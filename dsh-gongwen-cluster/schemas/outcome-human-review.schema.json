@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gongwen:outcome-human-review:1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "manifest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "reviewer_declaration": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "target_editor": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "criteria": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "scope_complete": {
+          "type": "boolean"
+        },
+        "facts_supported": {
+          "type": "boolean"
+        },
+        "current_terms": {
+          "type": "boolean"
+        },
+        "text_complete": {
+          "type": "boolean"
+        },
+        "all_pages_checked": {
+          "type": "boolean"
+        },
+        "editable_in_target": {
+          "type": "boolean"
+        },
+        "pending_resolved": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "scope_complete",
+        "facts_supported",
+        "current_terms",
+        "text_complete",
+        "all_pages_checked",
+        "editable_in_target",
+        "pending_resolved"
+      ]
+    },
+    "unresolved_critical": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "decision": {
+      "enum": [
+        "accept",
+        "request_changes"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 2000
+    }
+  },
+  "required": [
+    "schema_version",
+    "manifest_sha256",
+    "reviewer_declaration",
+    "target_editor",
+    "reviewed_at",
+    "criteria",
+    "unresolved_critical",
+    "decision",
+    "notes"
+  ]
+}

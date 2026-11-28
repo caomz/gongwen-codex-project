@@ -1,0 +1,32 @@
+[
+  {
+    "skill": "gongwen-draft",
+    "active_sha256": "7761a0eea38770d39adea255c90f9e733248da5e552c8d7e8e00205cbae9503e",
+    "candidate_sha256": "121c8851a5d9627a1d658677439665e03eeeb0a07ae75f7783700fcdb5921b3a",
+    "before_bytes": 5325,
+    "after_bytes": 3525,
+    "hypothesis": "单一候选假设：按明确入口和真实投影字段执行本角色，避免旧契约混入、状态猜测和虚构工具调用。",
+    "evidence": "E0接口/题目一致性验证；未进行独立模型行为比较。",
+    "activation": "not_applied"
+  },
+  {
+    "skill": "gongwen-review",
+    "active_sha256": "84799610a7a6a443eaf98696a1f8fcbafbab7ecb8376add1a3403fccecb06995",
+    "candidate_sha256": "4089bc5e5f1c20711c98e0ab6cf9a3e7e381eea5522797e572af32e3faba1f9a",
+    "before_bytes": 5231,
+    "after_bytes": 3558,
+    "hypothesis": "单一候选假设：按明确入口和真实投影字段执行本角色，避免旧契约混入、状态猜测和虚构工具调用。",
+    "evidence": "E0接口/题目一致性验证；未进行独立模型行为比较。",
+    "activation": "not_applied"
+  },
+  {
+    "skill": "gongwen-revision",
+    "active_sha256": "0833c0ab0572aef7047bfb3e2bcf5ce5bb5c3056e43643f4b9ab5990387a58b2",
+    "candidate_sha256": "75cab5058e8d2a3fb106968d232069ce247ce35bf4049c81dc1cd3d6700c6492",
+    "before_bytes": 5196,
+    "after_bytes": 3487,
+    "hypothesis": "单一候选假设：按明确入口和真实投影字段执行本角色，避免旧契约混入、状态猜测和虚构工具调用。",
+    "evidence": "E0接口/题目一致性验证；未进行独立模型行为比较。",
+    "activation": "not_applied"
+  }
+]

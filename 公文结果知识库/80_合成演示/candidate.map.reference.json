@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "case_id": "DEMO-WEEK-01",
+  "order_sha256": "80190e514c0c032b25d425aae82bb9b992b76adba2fbb49d43955728a2d7344f",
+  "context_sha256": "6f3cd506ae678ac6cef91a522d4f730523d722ac23f92f724a5f260e12704205",
+  "document_sha256": "e02e0437d24a6a210d83e86c252a694b122167923704b4eebeecb4c7117bc4ac",
+  "blocks": [
+    {
+      "index": 0,
+      "section_id": "progress",
+      "fact_ids": [],
+      "rule_ids": []
+    },
+    {
+      "index": 1,
+      "section_id": "progress",
+      "fact_ids": [
+        "F1"
+      ],
+      "rule_ids": [
+        "R1"
+      ]
+    },
+    {
+      "index": 2,
+      "section_id": "issues",
+      "fact_ids": [],
+      "rule_ids": []
+    },
+    {
+      "index": 3,
+      "section_id": "issues",
+      "fact_ids": [
+        "F2"
+      ],
+      "rule_ids": [
+        "R1"
+      ]
+    },
+    {
+      "index": 4,
+      "section_id": "next",
+      "fact_ids": [],
+      "rule_ids": []
+    },
+    {
+      "index": 5,
+      "section_id": "next",
+      "fact_ids": [
+        "F3"
+      ],
+      "rule_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "changes": []
+}

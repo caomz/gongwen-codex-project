@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gongwen-cluster:stage-result:1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "skill",
+    "status",
+    "findings",
+    "artifacts",
+    "unverified",
+    "task_id",
+    "step",
+    "input_file_sha256",
+    "previous_receipt_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.1"
+    },
+    "skill": {
+      "enum": [
+        "gongwen-orchestrator",
+        "gongwen-intake",
+        "gongwen-genre",
+        "gongwen-draft",
+        "gongwen-review",
+        "gongwen-style",
+        "gongwen-layout",
+        "gongwen-docx-audit",
+        "gongwen-revision",
+        "gongwen-release"
+      ]
+    },
+    "status": {
+      "enum": [
+        "not_started",
+        "awaiting_input",
+        "passed",
+        "findings",
+        "blocked",
+        "manual_review_required"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "severity",
+          "code",
+          "location",
+          "evidence",
+          "suggestion",
+          "requires_confirmation"
+        ],
+        "properties": {
+          "severity": {
+            "enum": [
+              "error",
+              "warning",
+              "info"
+            ]
+          },
+          "code": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "suggestion": {
+            "type": "string"
+          },
+          "requires_confirmation": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "unverified": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "step": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30
+    },
+    "input_file_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "previous_receipt_sha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "passed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "findings": {
+            "not": {
+              "contains": {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "severity": {
+                        "const": "error"
+                      }
+                    },
+                    "required": [
+                      "severity"
+                    ]
+                  },
+                  {
+                    "properties": {
+                      "requires_confirmation": {
+                        "const": true
+                      }
+                    },
+                    "required": [
+                      "requires_confirmation"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "unverified": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "findings": {
+            "contains": {
+              "properties": {
+                "severity": {
+                  "const": "error"
+                }
+              },
+              "required": [
+                "severity"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "enum": [
+              "blocked",
+              "awaiting_input"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

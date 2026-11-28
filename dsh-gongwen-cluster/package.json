@@ -1,0 +1,76 @@
+{
+  "name": "dsh-gongwen-cluster",
+  "version": "0.2.0-alpha.2",
+  "description": "周期材料送审交付 Skills 集群：范围验收、事实来源、专业起草审校、Word交付、确认反馈与效果测量；Alpha，未完成DSH实机验收。",
+  "type": "module",
+  "main": "./index.mjs",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "skills",
+    "gongwen",
+    "official-document"
+  ],
+  "engines": {
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": "0.2.3-alpha.2"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json",
+    "./locale/*": "./locale/*"
+  },
+  "files": [
+    "index.mjs",
+    "src/*.mjs",
+    "skills/*/SKILL.md",
+    "shared/*.md",
+    "schemas/*.json",
+    "scripts/*.py",
+    "tests/*.py",
+    "tests/*.mjs",
+    "docs/*.md",
+    "examples/*.json",
+    "registry/*.json",
+    "locale/*.json",
+    "market/*.md",
+    "vendor/official-doc-writer/*.py",
+    "vendor/official-doc-writer/*.md",
+    "vendor/official-doc-writer/*.json",
+    "vendor/official-doc-writer/*.toml",
+    "vendor/official-doc-writer/requirements*.txt",
+    "vendor/official-doc-writer/LICENSE",
+    "vendor/official-doc-writer/official_doc_writer/*.py",
+    "vendor/official-doc-writer/scripts/*.py",
+    "vendor/official-doc-writer/tests/*.py",
+    "vendor/official-doc-writer/examples/*.json",
+    "vendor/official-doc-writer/rules/*.md",
+    "vendor/official-doc-writer/rules/*.json",
+    "vendor/official-doc-writer/schemas/*.json",
+    "vendor/official-doc-writer/references/*.md",
+    "vendor/official-doc-writer/fonts/README.md",
+    "requirements.txt",
+    "requirements-dev.txt",
+    "cordis.patch.yml",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md",
+    "SECURITY.md",
+    "TEST_REPORT.md",
+    "CHANGELOG.md",
+    "SOURCE_SHA256SUMS",
+    "examples/outcome-demo/*.json",
+    "examples/outcome-demo/*.md",
+    "examples/outcome-demo/sources/*.txt"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "python scripts/cluster.py self-check"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

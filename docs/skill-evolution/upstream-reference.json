@@ -1,0 +1,21 @@
+{
+  "reviewed_on": "2026-11-26",
+  "repository": "https://github.com/alchaincyf/darwin-skill",
+  "latest_release_observed": "v3.0.2",
+  "release_commit": "5a8e633a20ea5bb2bf8b9c697c6da04ad85740ba",
+  "upstream_code_vendored": false,
+  "full_tag_archive_downloaded": false,
+  "source_basis": [
+    "README via web",
+    "Releases via web",
+    "master SKILL.md via raw webpage",
+    "master eval-protocol.md via GitHub page",
+    "5a8e633 commit diff via web"
+  ],
+  "license_observed": "MIT",
+  "implementation": "independent project-specific adaptation",
+  "upstream_cli_compatibility_claimed": false,
+  "rechecked_on": "2026-11-26",
+  "full_upstream_script_retrieved_this_round": false,
+  "reference_release_changed": false
+}

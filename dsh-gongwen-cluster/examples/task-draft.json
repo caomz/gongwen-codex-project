@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "task_id": "demo-draft",
+  "task": "draft",
+  "deliverable": "docx",
+  "style": false,
+  "classification": "public"
+}

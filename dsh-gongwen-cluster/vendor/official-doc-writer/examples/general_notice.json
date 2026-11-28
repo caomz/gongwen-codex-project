@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "doc_type": "通知",
+  "mode": "draft",
+  "layout_profile": "general",
+  "header_mode": "electronic",
+  "writing_direction": "downward",
+  "issuer": "示例资料管理组（虚构）",
+  "title": "关于开展示例资料核对工作的通知",
+  "recipients": [
+    "各示例小组"
+  ],
+  "issuer_signature": "示例资料管理组",
+  "signed_date": "2026-11-20",
+  "body_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "本文件为虚构版式测试稿，用于检查一般公文版头、主送机关、附件、署名日期和版记的输出，不作为实际发文。"
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "一、核对事项"
+    },
+    {
+      "kind": "paragraph",
+      "text": "请按随文示例清单核对资料名称与记录内容。只有附件名称而没有正文的，不补造附件内容；所有修改均应保留核对依据。"
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "二、记录要求"
+    },
+    {
+      "kind": "paragraph",
+      "text": "核对结果使用附件所列字段填写。无法确认的项目标注“待确认”，不自行推测事实或作出完成结论。"
+    },
+    {
+      "kind": "paragraph",
+      "text": "特此通知。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "DEMO",
+      "title": "虚构测试输入",
+      "location": "examples/general_notice.json；仅用于软件测试"
+    }
+  ],
+  "issuer_mark": "示例资料管理组文件",
+  "doc_number": "示资〔2026〕1号",
+  "signature_mode": "seal_space",
+  "attachments": [
+    {
+      "title": "示例资料核对清单",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "本清单为测试附件，内容均为虚构。表内字段用于验证原生表格、表头及跨页连续编号。"
+        },
+        {
+          "kind": "table",
+          "header": true,
+          "rows": [
+            [
+              "序号",
+              "资料名称",
+              "核对说明"
+            ],
+            [
+              "1",
+              "示例目录",
+              "名称与示例原文一致"
+            ],
+            [
+              "2",
+              "示例记录",
+              "待确认项目单独说明"
+            ],
+            [
+              "3",
+              "示例附件",
+              "不填入没有来源的数据"
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "备注：未提供的真实业务数据不在此示例中补写。"
+        }
+      ]
+    }
+  ],
+  "copy_to": [
+    "示例资料审阅组"
+  ],
+  "print_issuer": "示例资料管理组",
+  "print_date": "2026-11-21"
+}

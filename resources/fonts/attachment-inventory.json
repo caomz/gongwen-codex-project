@@ -1,0 +1,105 @@
+{
+  "schema": "font-observation/1",
+  "input_archive_sha256": "c4b77424498f6bf182c0eaa4c1744dbc423f45d6eccc128e0ca01f1c546defa2",
+  "observations": [
+    {
+      "file": "SIMSUN.TTC",
+      "sha256": "05068fa1acae212120dcc7e98c884b174a6eca252a636b4b64030235473ec27e",
+      "bytes": 18008680,
+      "faces": [
+        {
+          "index": 0,
+          "family_names": [
+            "SimSun",
+            "宋体"
+          ],
+          "fsType": 8
+        },
+        {
+          "index": 1,
+          "family_names": [
+            "NSimSun",
+            "新宋体"
+          ],
+          "fsType": 8
+        }
+      ],
+      "binary_included": false,
+      "local_use_authorized": null,
+      "embedding_flag_is_distribution_license": false
+    },
+    {
+      "file": "方正小标宋GBK.TTF",
+      "sha256": "071768c8b8e2ade4e739814bc863418c090bfe3a6f61c85992d4234ecb468ec8",
+      "bytes": 13099364,
+      "faces": [
+        {
+          "index": 0,
+          "family_names": [
+            "FZXiaoBiaoSong-B05",
+            "方正小标宋_GBK"
+          ],
+          "fsType": 8
+        }
+      ],
+      "binary_included": false,
+      "local_use_authorized": null,
+      "embedding_flag_is_distribution_license": false
+    },
+    {
+      "file": "SIMKAI.TTF",
+      "sha256": "9dd76f7ab430edd091db24c3f18e71410325c1414141aad5fe67947873ffba06",
+      "bytes": 11787328,
+      "faces": [
+        {
+          "index": 0,
+          "family_names": [
+            "KaiTi",
+            "楷体"
+          ],
+          "fsType": 8
+        }
+      ],
+      "binary_included": false,
+      "local_use_authorized": null,
+      "embedding_flag_is_distribution_license": false
+    },
+    {
+      "file": "SIMHEI.TTF",
+      "sha256": "aa4560dd8fe5645745fed3ffa301c3ca4d6c03cbd738145b613303961ba733b8",
+      "bytes": 9753388,
+      "faces": [
+        {
+          "index": 0,
+          "family_names": [
+            "SimHei",
+            "黑体"
+          ],
+          "fsType": 8
+        }
+      ],
+      "binary_included": false,
+      "local_use_authorized": null,
+      "embedding_flag_is_distribution_license": false
+    },
+    {
+      "file": "SIMFANG.TTF",
+      "sha256": "3e2d44b01c9a248a61bedae4f15c8aae501328b1f7adfe6e111a5da5aa5c5104",
+      "bytes": 10578152,
+      "faces": [
+        {
+          "index": 0,
+          "family_names": [
+            "FangSong",
+            "仿宋"
+          ],
+          "fsType": 8
+        }
+      ],
+      "binary_included": false,
+      "local_use_authorized": null,
+      "embedding_flag_is_distribution_license": false
+    }
+  ],
+  "note": "名称和哈希仅是附件实测；不自动授予使用、安装、嵌入或再分发权利。"
+}

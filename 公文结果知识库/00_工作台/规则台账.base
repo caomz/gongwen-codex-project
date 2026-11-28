@@ -1,0 +1,15 @@
+filters:
+  and:
+  - file.ext == "md"
+  - note.type == "rule"
+  - '!file.inFolder("99_模板")'
+  - '!file.inFolder("80_合成演示")'
+views:
+- type: table
+  name: 规则台账
+  order:
+  - file.name
+  - note.kind
+  - note.status
+  - note.valid_until
+  - note.rule_key

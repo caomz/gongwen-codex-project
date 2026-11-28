@@ -1,0 +1,275 @@
+{
+  "schema": "resource-genres/1",
+  "source": "official-doc-writer/scripts/smart_prompts.py",
+  "source_sha256": "8ab455c34094cef2e9023dee57e58cc13794d41d14b92adc30eba4cf0a7f8351",
+  "authoritative_standard": false,
+  "genres": [
+    {
+      "name": "通知",
+      "opening_examples": [
+        "为{subject}，现{action}如下：",
+        "根据{basis}，决定{action}。",
+        "为了{purpose}，现将{content}通知如下：",
+        "经{authority}研究决定，现就{subject}通知如下："
+      ],
+      "ending_examples": [
+        "特此通知。",
+        "请认真贯彻执行。",
+        "请遵照执行。",
+        "以上通知，请认真贯彻落实。"
+      ],
+      "structure_examples": [
+        "一、{背景和目的}",
+        "二、{主要内容}",
+        "三、{具体要求}",
+        "四、{执行时间}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "报告",
+      "opening_examples": [
+        "现将{subject}报告如下：",
+        "关于{subject}情况报告如下：",
+        "根据{requirement}，现将{content}报告如下：",
+        "按照{instruction}，现就{subject}报告如下："
+      ],
+      "ending_examples": [
+        "特此报告。",
+        "以上报告，请审阅。",
+        "以上报告如有不妥，请指正。",
+        "专此报告。"
+      ],
+      "structure_examples": [
+        "一、{工作背景}",
+        "二、{主要做法}",
+        "三、{取得成效}",
+        "四、{存在问题}",
+        "五、{下一步打算}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "请示",
+      "opening_examples": [
+        "关于{subject}的请示",
+        "现就{subject}请示如下：",
+        "为{purpose}，拟{action}，现请示如下："
+      ],
+      "ending_examples": [
+        "妥否，请批示。",
+        "以上请示，请予批复。",
+        "当否，请批示。",
+        "以上请示如无不妥，请批复。"
+      ],
+      "structure_examples": [
+        "一、{请示事由}",
+        "二、{请示事项}",
+        "三、{请示理由}",
+        "四、{建议方案}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "函",
+      "opening_examples": [
+        "关于{subject}的函",
+        "现就{subject}函告如下：",
+        "为{purpose}，商请{action}，现函告如下："
+      ],
+      "ending_examples": [
+        "请予研究函复。",
+        "特此函告。",
+        "盼复。",
+        "请予支持为盼。",
+        "特此函达。"
+      ],
+      "structure_examples": [
+        "一、{发函事由}",
+        "二、{主要内容}",
+        "三、{请求事项}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "通报",
+      "opening_examples": [
+        "现将{subject}通报如下：",
+        "关于{subject}情况的通报",
+        "为{purpose}，现将{content}通报如下："
+      ],
+      "ending_examples": [
+        "特此通报。",
+        "望各单位引以为戒。",
+        "希各单位认真学习借鉴。"
+      ],
+      "structure_examples": [
+        "一、{通报事由}",
+        "二、{基本情况}",
+        "三、{经验教训}",
+        "四、{工作要求}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "纪要",
+      "opening_examples": [
+        "{meeting_name}纪要",
+        "{date}，{organizer}召开{meeting_name}，现将会议主要情况纪要如下："
+      ],
+      "ending_examples": [
+        "（纪要一般不写结尾语）"
+      ],
+      "structure_examples": [
+        "会议时间：{time}",
+        "会议地点：{location}",
+        "参会人员：{participants}",
+        "会议议题：{agenda}",
+        "会议内容：{content}",
+        "会议决定：{decisions}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "决定",
+      "opening_examples": [
+        "为{purpose}，决定{action}。",
+        "经{authority}研究，决定{action}。"
+      ],
+      "ending_examples": [
+        "（决定一般不写结尾语）",
+        "本决定自发布之日起施行。"
+      ],
+      "structure_examples": [
+        "一、{决定事由}",
+        "二、{决定事项}",
+        "三、{执行要求}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "意见",
+      "opening_examples": [
+        "为{purpose}，现提出如下意见：",
+        "关于{subject}的意见",
+        "根据{basis}，现就{subject}提出如下意见："
+      ],
+      "ending_examples": [
+        "以上意见，请结合实际贯彻执行。",
+        "以上意见如无不妥，请批转各地执行。"
+      ],
+      "structure_examples": [
+        "一、{指导思想}",
+        "二、{基本原则}",
+        "三、{主要目标}",
+        "四、{重点任务}",
+        "五、{保障措施}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "批复",
+      "opening_examples": [
+        "你{unit}《关于{subject}的请示》收悉。现批复如下：",
+        "关于{subject}的批复"
+      ],
+      "ending_examples": [
+        "此复。",
+        "特此批复。"
+      ],
+      "structure_examples": [
+        "一、{批复依据}",
+        "二、{批复意见}",
+        "三、{执行要求}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    },
+    {
+      "name": "命令(令)",
+      "opening_examples": [
+        "为{purpose}，现发布命令如下：",
+        "根据{authority}，现发布{order_type}："
+      ],
+      "ending_examples": [
+        "（命令一般不写结尾语）",
+        "此令。"
+      ],
+      "structure_examples": [
+        "一、{命令事由}",
+        "二、{命令事项}",
+        "三、{执行要求}"
+      ],
+      "source_method": "AST literal extraction; no uploaded code executed",
+      "usable_for_beginner_delivery": false,
+      "guards": [
+        "只作写作参考，不代表本入口支持该正式文种。",
+        "结构可选，用户要求优先；不得强制补齐无依据章节。",
+        "含“根据”“经…研究决定”“决定”“要求”等表达须有已确认依据和相应权限。",
+        "开头/结尾不自动拼接，不擅填期限、机关、数字、成效、审批或密级。"
+      ]
+    }
+  ]
+}

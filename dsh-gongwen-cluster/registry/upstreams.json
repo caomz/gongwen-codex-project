@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "automatic_download": false,
+  "sources": [
+    {
+      "id": "mizzlelover",
+      "repository": "https://github.com/mizzlelover/gongwen-gbt9704-skill",
+      "license_observed": "MIT",
+      "integration_status": "not-vendored",
+      "eligibility": "permissive-candidate",
+      "roles": [
+        "gongwen-layout",
+        "gongwen-docx-audit"
+      ],
+      "review_note": "独立排版/验证的候选后端；与v2选择一个负责生成，不双重改同一DOCX。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    },
+    {
+      "id": "linhut",
+      "repository": "https://github.com/linhut/gongwen-skill",
+      "license_observed": "MIT",
+      "integration_status": "not-vendored",
+      "eligibility": "permissive-candidate",
+      "roles": [
+        "gongwen-revision"
+      ],
+      "review_note": "原生修订、批注和复杂Word修复候选；未接入运行时。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    },
+    {
+      "id": "liuxiangjian",
+      "repository": "https://github.com/Liuxiangjian-ai/official-document-skill",
+      "license_observed": "MIT",
+      "integration_status": "not-vendored",
+      "eligibility": "permissive-candidate",
+      "roles": [
+        "gongwen-review",
+        "gongwen-style"
+      ],
+      "review_note": "写作审校参考；接入前修复/验证头部，不作为排版器。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    },
+    {
+      "id": "kagura-writing",
+      "repository": "https://github.com/KaguraNanaga/official-document-writing-skill",
+      "license_observed": "MIT",
+      "integration_status": "not-vendored",
+      "eligibility": "permissive-candidate",
+      "roles": [
+        "gongwen-genre",
+        "gongwen-draft"
+      ],
+      "review_note": "按需抽取文种与结构参考，不常驻整份大提示。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    },
+    {
+      "id": "kagura-format",
+      "repository": "https://github.com/KaguraNanaga/document-format-skills",
+      "license_observed": "MIT",
+      "integration_status": "not-vendored",
+      "eligibility": "permissive-candidate",
+      "roles": [
+        "gongwen-docx-audit",
+        "gongwen-revision"
+      ],
+      "review_note": "诊断和确认后修复；保护网址、数值、引用。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    },
+    {
+      "id": "cwyalpha",
+      "repository": "https://github.com/cwyalpha/Word-Formatter-Pro",
+      "license_observed": "MIT",
+      "integration_status": "not-vendored",
+      "eligibility": "permissive-candidate",
+      "roles": [
+        "gongwen-docx-audit",
+        "gongwen-revision"
+      ],
+      "review_note": "批处理及转换候选；需按Windows/LibreOffice分别验收。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    },
+    {
+      "id": "dyz",
+      "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+      "license_observed": "PolyForm-Noncommercial-1.0.0",
+      "integration_status": "not-vendored",
+      "eligibility": "license-review-required",
+      "roles": [
+        "gongwen-intake",
+        "gongwen-genre",
+        "gongwen-draft",
+        "gongwen-review"
+      ],
+      "review_note": "领域流程及行业规则候选；不得默认为无商业限制，未捆绑。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    },
+    {
+      "id": "lieflat",
+      "repository": "https://github.com/larashero3-dotcom/lieflat-gongwen",
+      "license_observed": "PolyForm-Noncommercial-1.0.0",
+      "integration_status": "not-vendored",
+      "eligibility": "license-review-required",
+      "roles": [
+        "gongwen-style"
+      ],
+      "review_note": "仅适用材料类型的文风参数；不得为配额制造数字/案例。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    },
+    {
+      "id": "cycleuser",
+      "repository": "https://github.com/cycleuser/Skills",
+      "license_observed": "UNRESOLVED (subskill MIT / root GPL-3.0)",
+      "integration_status": "not-vendored",
+      "eligibility": "blocked-license-ambiguity",
+      "roles": [
+        "gongwen-genre"
+      ],
+      "review_note": "先澄清许可证和共享资源；不直接并入默认包。",
+      "commit": null,
+      "license_evidence": "附件《公文技能审查与改进建议.md》；发布前对固定提交重新核对",
+      "reviewed_at": "2026-11-25"
+    }
+  ]
+}

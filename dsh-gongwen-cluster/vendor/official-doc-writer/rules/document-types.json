@@ -1,0 +1,85 @@
+{
+  "note": "支持写作提示/材料草稿不等于实现专用版式；来源为附件smart_prompts与规范转录，新增约束为本次工程设计。",
+  "document_types": [
+    {
+      "name": "通知",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": false,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "报告",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": true,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "请示",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": true,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "函",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": false,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "通报",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": false,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "纪要",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": false,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "决定",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": false,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "意见",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": false,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "批复",
+      "draft": true,
+      "general_formal_pending_review": true,
+      "specialized_layout": false,
+      "upward_required": false,
+      "guide": "rules/writing.md"
+    },
+    {
+      "name": "命令（令）",
+      "draft": true,
+      "general_formal_pending_review": false,
+      "specialized_layout": false,
+      "upward_required": false,
+      "guide": "rules/writing.md"
+    }
+  ]
+}

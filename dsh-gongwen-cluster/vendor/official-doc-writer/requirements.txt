@@ -1,0 +1,4 @@
+# Pinned to versions used for this release's local tests, not a claim of latest versions.
+python-docx==1.2.0
+lxml==6.1.1
+fonttools==4.63.0

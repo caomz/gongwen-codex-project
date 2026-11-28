@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "origin": "user-attachment:official-doc-writer-v2.0.0-optimized.zip",
+  "origin_sha256": "881a801bd0ce443c24c4a109ed6755b53e818b91c71cb5a0d7a5c46407c6496e",
+  "version": "2.0.1+outcome.1",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "vendor/official-doc-writer/CHANGELOG.md",
+      "sha256": "7e1aae5e56b3615cd292bf8a76ae2fdbc5368006d1849945ff7c28bc6a32467b"
+    },
+    {
+      "path": "vendor/official-doc-writer/LICENSE",
+      "sha256": "e6f2f978718a462194c849a44867f318a0b2609c037a9f982ec95129dcf0e4d6"
+    },
+    {
+      "path": "vendor/official-doc-writer/MIGRATION.md",
+      "sha256": "fe91c48125b6c2cbded1cab4026d9f6b6c7ae625bc27fdaa394dc36c981a563b"
+    },
+    {
+      "path": "vendor/official-doc-writer/PROVENANCE.json",
+      "sha256": "2cbbc003ccbe365eb7d15b229362d2ea7d186033b5b0e3c14ea45c36a1fcfb98"
+    },
+    {
+      "path": "vendor/official-doc-writer/README.md",
+      "sha256": "80d0bee30fd34d0e418d551b73902b6f94b7ec2d98de817eb262d66711bec7c6"
+    },
+    {
+      "path": "vendor/official-doc-writer/SECURITY.md",
+      "sha256": "04ca604acdce061363f11c8000d5f5e5aa12f5f0c0b34d57ca768799bd55d120"
+    },
+    {
+      "path": "vendor/official-doc-writer/SKILL.md",
+      "sha256": "68483c578e97c84d895ea98d001a0a1f39bb2c8171c607d97c482e2dcfbc822a"
+    },
+    {
+      "path": "vendor/official-doc-writer/_meta.json",
+      "sha256": "6c6b731b7c439fe665def561bfcc2fde5769df3c81febcfbae60de4fcff93b5f"
+    },
+    {
+      "path": "vendor/official-doc-writer/document_generator.py",
+      "sha256": "c05e045e2706619a779999833a9b0a5fada827e396ce4851186e247bbb8958f4"
+    },
+    {
+      "path": "vendor/official-doc-writer/examples/general_notice.json",
+      "sha256": "b1849558b78c168682966c84496126230ee02fa1c8889bc48fa01f3a3bbee68c"
+    },
+    {
+      "path": "vendor/official-doc-writer/examples/legacy_notice.json",
+      "sha256": "99d192217db9b39b4895fb8c0f9f8a46f010c21dbebdd3a9d7aec7429602c4fa"
+    },
+    {
+      "path": "vendor/official-doc-writer/examples/material_notice.json",
+      "sha256": "54e064977e344c295103a0d0429ba5db2a119e677dd5fe531baa001506ef351b"
+    },
+    {
+      "path": "vendor/official-doc-writer/examples/upward_request.json",
+      "sha256": "c5017af3ba1cd5018b3673ce97260a3b1ca8d72d8bec69e061f4f969c69c460e"
+    },
+    {
+      "path": "vendor/official-doc-writer/examples.md",
+      "sha256": "3cbc58c3e6bd98626c8f37861f57bbbcb52d2227c36b8ef11f4d3d2ba678410c"
+    },
+    {
+      "path": "vendor/official-doc-writer/fonts/README.md",
+      "sha256": "25df19e095423d6c1fd609559a9d054ab504741b8bd219dfddba40dc622aeae7"
+    },
+    {
+      "path": "vendor/official-doc-writer/official_doc_writer/__init__.py",
+      "sha256": "ec9d698f75a60938293df0234907576c17d0770b1d792cced5f4a071385f76fa"
+    },
+    {
+      "path": "vendor/official-doc-writer/official_doc_writer/checks.py",
+      "sha256": "677fb05f3ef5c286c320da3f25af3a85fe0a4cb7eb32e636ce964c0ce5c770f1"
+    },
+    {
+      "path": "vendor/official-doc-writer/official_doc_writer/cli.py",
+      "sha256": "ffdfd7bd6c9f7b1fbfed1942b8e0a13e096c4309aaf41b7e568ff92b8a8698fe"
+    },
+    {
+      "path": "vendor/official-doc-writer/official_doc_writer/files.py",
+      "sha256": "dae291ba6ad7c15af9389ddfeed9b073702f5f434565c5fbe3007f49c461db7a"
+    },
+    {
+      "path": "vendor/official-doc-writer/official_doc_writer/fonts.py",
+      "sha256": "bd6c9af5c36bc59180127efd6d0dbd8f6662e2f42978852710af660144535cff"
+    },
+    {
+      "path": "vendor/official-doc-writer/official_doc_writer/generator.py",
+      "sha256": "1b5a2d8fd59cc6e0da1f1c5cecf514424278b9484bf0681d4e7c2ca01cd626f8"
+    },
+    {
+      "path": "vendor/official-doc-writer/official_doc_writer/model.py",
+      "sha256": "5324c79d5797f019964d0fb7820cec24272c7249f0a7ba558b37a6d1d0626d9d"
+    },
+    {
+      "path": "vendor/official-doc-writer/pyproject.toml",
+      "sha256": "304a102a327453853a0f6bcd00874b71cc3c85f45f338b6a8b430ab945cdcbb9"
+    },
+    {
+      "path": "vendor/official-doc-writer/references/GBT_9704-2012_党政机关公文格式.md",
+      "sha256": "1d462c57ce39c3ac81078c2fe8f8b6b61129a446aba8827c8c89e141ff89f549"
+    },
+    {
+      "path": "vendor/official-doc-writer/requirements-dev.txt",
+      "sha256": "657be079eb1c6b3c99025601c681d51adce24dc780d985a92ad478b7936e1f18"
+    },
+    {
+      "path": "vendor/official-doc-writer/requirements.txt",
+      "sha256": "8694982cb0a643b4396e48e9665b04293d5deaef33899c028f2eb0bf984642da"
+    },
+    {
+      "path": "vendor/official-doc-writer/rules/document-types.json",
+      "sha256": "f1da75a4704b3c6d66c5b94f4a835c0d8f6448cb2717ea907bc35187d823bd5e"
+    },
+    {
+      "path": "vendor/official-doc-writer/rules/layout-matrix.md",
+      "sha256": "3114c52877d247f94b0cad65e842df21e1b565744f9d7404a13ee338da571250"
+    },
+    {
+      "path": "vendor/official-doc-writer/rules/writing.md",
+      "sha256": "f3511bc30ac3abb6d9df653609cf05e66b03425a849ad4bdb2478f2db7f2c8c6"
+    },
+    {
+      "path": "vendor/official-doc-writer/schemas/document.schema.json",
+      "sha256": "ce35d4862c2fc381964e6f30d9a57532f37b70d13faffabdf8ecfc1470c17d4e"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/__init__.py",
+      "sha256": "282b64e8aa65bcfaa76ef732fbb68d6c71b8f90200968b185faa324da9466650"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/check_docx.py",
+      "sha256": "6aa6453aec374bbcd1969d3164715a4e09dc787cdbd1004bd2b8a66d88914fbd"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/dialog_manager.py",
+      "sha256": "b54b9fc304a4c8cdab0d225f11227a4a0348018d16ea68373824605f43056bc3"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/doctor.py",
+      "sha256": "0c0088f5e1908b192273eb452218116d3e4dced1a1dfb0291b84b500b2c37e4c"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/generate.py",
+      "sha256": "45db7e737b33f364b2439f459dc411925ae808be3ea8a665ac6e2c9dbaad10dc"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/generate_official_doc.py",
+      "sha256": "8053c36e436c173814c721fae7f0be1c79492e0f03b7570ce6818ec193e3acc8"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/install_fonts.py",
+      "sha256": "e50f38c714ff862d6f8bdf07bcbfaa740a35050f0a6dcd78e01f2e8d00be949a"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/smart_prompts.py",
+      "sha256": "6e83a517fe365e1b15e80ba176e560b46d239cb4bd1670c43059d6f058ad4dd1"
+    },
+    {
+      "path": "vendor/official-doc-writer/scripts/validate.py",
+      "sha256": "d3ea38ee55e1500d4deffa93eb7c2c73b545b6d87905c555a8f1d47469b12580"
+    },
+    {
+      "path": "vendor/official-doc-writer/tests/test_regressions.py",
+      "sha256": "e77956f9084be66558b410751fb400571a1401eefb1dde6a49fc2c322bc598dc"
+    }
+  ],
+  "modifications": [
+    "生成器Python源码与所含原始测试文件保持附件v2版本不变。",
+    "未分发原示例输出、历史测试报告、evals、缓存和vendor内.gitignore。",
+    "标准全文转录替换为资料位置与许可说明；不分发字体二进制。"
+  ],
+  "modified_locally": true,
+  "local_changes": "docs/FIXES-alpha.2.md"
+}

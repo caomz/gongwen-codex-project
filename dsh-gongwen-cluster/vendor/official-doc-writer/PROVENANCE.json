@@ -1,0 +1,48 @@
+{
+  "base_archive": "official-doc-writer.zip",
+  "base_archive_sha256": "c4b77424498f6bf182c0eaa4c1744dbc423f45d6eccc128e0ca01f1c546defa2",
+  "base_version": "1.0.0",
+  "optimized_version": "2.0.0",
+  "date": "2026-11-25",
+  "release_type": "user-requested derivative; not an official upstream release",
+  "unchanged_files": {
+    "LICENSE": "e6f2f978718a462194c849a44867f318a0b2609c037a9f982ec95129dcf0e4d6",
+    "references/GBT_9704-2012_党政机关公文格式.md": "69793fc18fac1cb4faac5ac595e35e0ce4d5a28d90381b48aa100085f0698261"
+  },
+  "retained_and_modified": [
+    "scripts/smart_prompts.py"
+  ],
+  "reimplemented": [
+    "scripts/dialog_manager.py",
+    "scripts/generate_official_doc.py",
+    "scripts/install_fonts.py",
+    "document_generator.py"
+  ],
+  "excluded": [
+    "all .ttf/.ttc/.otf font files",
+    "__pycache__ and .pyc files"
+  ],
+  "community_code_imported": false,
+  "cluster_derivative": {
+    "version": "2.0.1+cluster.2",
+    "cluster_version": "0.1.0-alpha.2",
+    "parent_cluster_archive_sha256": "ecb367ad9b83fc6b7a1739b66a1a053ed99d858e081a752a111353d49ad4f430",
+    "modified_files": [
+      "official_doc_writer/__init__.py",
+      "official_doc_writer/generator.py",
+      "official_doc_writer/cli.py",
+      "official_doc_writer/checks.py",
+      "official_doc_writer/files.py",
+      "pyproject.toml",
+      "_meta.json",
+      "README.md",
+      "CHANGELOG.md"
+    ],
+    "reason": "User-requested F01-F09 fixes; see cluster docs/FIXES-alpha.2.md"
+  },
+  "outcome_patch": {
+    "version": "2.0.1+outcome.1",
+    "scope": "expected input/task hashes; OPC validation; non-echoing unknown fields; original normalization retained",
+    "date": "2026-11-25"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "demo-profile",
+  "version": 1,
+  "sources": [
+    {
+      "id": "S1",
+      "path": "sources/weekly.txt",
+      "sha256": "21b9edf312df6045d50195629cc4a7252d2cdcb62d0adc5ed25333494e6248bc",
+      "authorized": true
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "source_id": "S1",
+      "start": 44,
+      "end": 78,
+      "quote": "本期共登记10项资料核对任务，其中3项已完成核对，其余7项正在推进。",
+      "statement": "本期共登记10项资料核对任务，其中3项已完成核对，其余7项正在推进。",
+      "period_start": "2026-11-16",
+      "period_end": "2026-11-22",
+      "confirmed": true,
+      "critical": true
+    },
+    {
+      "id": "F2",
+      "source_id": "S1",
+      "start": 79,
+      "end": 102,
+      "quote": "两份资料的字段名称仍需核实，尚未形成最终结论。",
+      "statement": "两份资料的字段名称仍需核实，尚未形成最终结论。",
+      "period_start": "2026-11-16",
+      "period_end": "2026-11-22",
+      "confirmed": true,
+      "critical": true
+    },
+    {
+      "id": "F3",
+      "source_id": "S1",
+      "start": 103,
+      "end": 134,
+      "quote": "下一步继续核对未完成事项，保留原始记录，不补写没有依据的成效。",
+      "statement": "下一步继续核对未完成事项，保留原始记录，不补写没有依据的成效。",
+      "period_start": "2026-11-16",
+      "period_end": "2026-11-22",
+      "confirmed": true,
+      "critical": true
+    }
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "kind": "style",
+      "key": "claims",
+      "value": "只陈述已有依据的进展，不使用“全面完成”等扩大结论。",
+      "status": "confirmed",
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-12-31",
+      "material_types": [
+        "brief",
+        "period_summary"
+      ],
+      "reason": "合成演示的明确表达要求"
+    }
+  ],
+  "pending": []
+}

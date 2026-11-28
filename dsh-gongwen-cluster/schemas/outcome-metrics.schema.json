@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gongwen:outcome-metrics:1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "task_key": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "arm": {
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "operator_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "task_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "model_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "minutes": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "prepare": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10000
+              },
+              "draft": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10000
+              },
+              "verify": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10000
+              },
+              "revise": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10000
+              },
+              "layout": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10000
+              },
+              "rework": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10000
+              }
+            },
+            "required": [
+              "prepare",
+              "draft",
+              "verify",
+              "revise",
+              "layout",
+              "rework"
+            ]
+          },
+          "setup_minutes": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "setup_allocation_count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "supplier_minutes": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "supplier_hourly_cost": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "variable_cost": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "revenue": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "quality_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "critical_errors": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "revision_rounds": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "accepted": {
+            "type": "boolean"
+          },
+          "repeat_payment_observed": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "task_key",
+          "arm",
+          "operator_id",
+          "task_fingerprint",
+          "model_id",
+          "minutes",
+          "setup_minutes",
+          "setup_allocation_count",
+          "supplier_minutes",
+          "supplier_hourly_cost",
+          "variable_cost",
+          "revenue",
+          "quality_score",
+          "critical_errors",
+          "revision_rounds",
+          "accepted",
+          "repeat_payment_observed"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 1000
+    }
+  },
+  "required": [
+    "schema_version",
+    "observations"
+  ]
+}

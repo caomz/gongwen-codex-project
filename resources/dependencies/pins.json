@@ -1,0 +1,31 @@
+{
+  "schema": "resource-dependencies/1",
+  "direct": {
+    "python-docx": "1.2.0",
+    "lxml": "6.1.1",
+    "fonttools": "4.63.0",
+    "jsonschema": "4.26.0",
+    "PyYAML": "6.0.3",
+    "pytest": "9.0.2"
+  },
+  "tested_environment_closure": {
+    "python-docx": "1.2.0",
+    "lxml": "6.1.1",
+    "fonttools": "4.63.0",
+    "jsonschema": "4.26.0",
+    "PyYAML": "6.0.3",
+    "pytest": "9.0.2",
+    "typing_extensions": "4.16.0",
+    "attrs": "26.1.0",
+    "jsonschema-specifications": "2025.9.1",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.5.1",
+    "iniconfig": "2.3.0",
+    "packaging": "25.0",
+    "pluggy": "1.6.0",
+    "Pygments": "2.20.0"
+  },
+  "platform_note": "闭包为当前验收环境记录。其他平台可能另需条件依赖，例如Windows的colorama；prepare需在匹配部署环境完成。",
+  "bundled_wheels": false,
+  "auto_network": false
+}

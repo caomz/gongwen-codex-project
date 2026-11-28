@@ -1,0 +1,14 @@
+filters:
+  and:
+  - file.ext == "md"
+  - note.type == "task"
+  - '!file.inFolder("99_模板")'
+  - '!file.inFolder("80_合成演示")'
+views:
+- type: table
+  name: 任务看板
+  order:
+  - file.name
+  - note.id
+  - note.period_end
+  - note.scope_confirmed

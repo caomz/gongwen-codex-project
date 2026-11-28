@@ -1,0 +1,48 @@
+{
+  "name": "gongwen-codex-project",
+  "version": "0.4.1-resources.2",
+  "cluster": "dsh-gongwen-cluster",
+  "vault": "公文结果知识库",
+  "skills": ".agents/skills",
+  "inherited_tests": 618,
+  "python_min": "3.11",
+  "node_min": 22,
+  "test_scope": "local-synthetic-no-model-no-GUI",
+  "codex_live_tested": false,
+  "source_pair": {
+    "cluster": "0.2.0-alpha.2",
+    "vault": "0.1.1"
+  },
+  "easy_workflow": "grassroots-task/1",
+  "easy_entry": "easy.py",
+  "easy_form_python_only": true,
+  "easy_repairs": "v0.2.3: quantity-unit vocabulary, faithful plain DOCX extraction, bounded JSON, shared version-bound inspect, latest-request UI, explicit source removal",
+  "skill_evolution": {
+    "reference_release": "darwin-skill v3.0.2",
+    "implemented": "isolated local evaluation controller",
+    "active_business_skills_changed": true,
+    "candidates": [
+      "gongwen-draft",
+      "gongwen-review",
+      "gongwen-revision"
+    ],
+    "E2_executed": false,
+    "E3_executed": false,
+    "protocol": "skill-experiment/2 for CLI",
+    "final_candidate_lift_required": true,
+    "projection_revision": "evaluation-projection/2",
+    "change_scope": "project-only resource routing, original role source unchanged; prior E2 not transferable"
+  },
+  "resource_layer": {
+    "version": "2",
+    "source": "official-doc-writer.zip",
+    "source_bytes_verified": true,
+    "font_files_bundled": false,
+    "wheel_binaries_bundled": false,
+    "active_skill_resource_routes_added": 8,
+    "changes": "按需文种/要素/版式参考，本机字体引用和离线依赖校验，不运行旧脚本",
+    "delivery_font_gate": "grassroots-delivery/2 actual-text coverage before generation and publication",
+    "offline_wheel_gate": "CRC/RECORD + first-verified-byte snapshot",
+    "resource_reads": "fixed core set + exact checked bytes"
+  }
+}

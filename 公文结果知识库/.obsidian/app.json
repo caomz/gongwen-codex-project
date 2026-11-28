@@ -1,0 +1,8 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00_工作台/收件箱",
+  "attachmentFolderPath": "02_来源/附件",
+  "newLinkFormat": "absolute",
+  "showLineNumber": true
+}

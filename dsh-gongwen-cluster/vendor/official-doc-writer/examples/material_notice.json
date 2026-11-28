@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.0",
+  "doc_type": "通知",
+  "mode": "draft",
+  "layout_profile": "material",
+  "header_mode": "none",
+  "writing_direction": "downward",
+  "issuer": "示例资料管理组（虚构）",
+  "title": "关于开展示例资料核对工作的通知",
+  "recipients": [
+    "各示例小组"
+  ],
+  "issuer_signature": "示例资料管理组",
+  "signed_date": "2026-11-20",
+  "body_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "本文件仅用于测试公文技能的内容保持与版式效果，所列单位、日期、事项均为虚构，不作为实际工作安排。"
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "一、核对范围"
+    },
+    {
+      "kind": "paragraph",
+      "text": "本次测试使用示例资料目录，核对字段名称是否清晰、附件说明是否一致。未提供的内容保留为待确认事项，不另行补造。"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "（一）资料名称"
+    },
+    {
+      "kind": "paragraph",
+      "text": "逐项对照目录原文，保留原有名称，不擅自扩大核对范围。"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "1. 名称核对"
+    },
+    {
+      "kind": "paragraph",
+      "text": "名称存在差异时，在核对记录中说明差异，不直接覆盖原始资料。"
+    },
+    {
+      "kind": "heading",
+      "level": 4,
+      "text": "（1）保留依据"
+    },
+    {
+      "kind": "paragraph",
+      "text": "需要进一步核实的项目，应记明待确认内容及其来源位置。"
+    },
+    {
+      "kind": "paragraph",
+      "text": "特此通知。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "DEMO",
+      "title": "虚构测试输入",
+      "location": "examples/material_notice.json；仅用于软件测试"
+    }
+  ]
+}

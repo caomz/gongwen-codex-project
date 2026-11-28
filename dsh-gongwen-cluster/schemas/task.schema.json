@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gongwen-cluster:task:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "task_id",
+    "task"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "task": {
+      "enum": [
+        "draft",
+        "polish",
+        "review",
+        "format",
+        "diagnose",
+        "revise",
+        "deliver"
+      ]
+    },
+    "deliverable": {
+      "enum": [
+        "text",
+        "docx",
+        "report"
+      ]
+    },
+    "style": {
+      "type": "boolean"
+    },
+    "classification": {
+      "enum": [
+        "public",
+        "internal",
+        "sensitive",
+        "classified"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "enum": [
+              "format",
+              "revise"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "deliverable"
+        ],
+        "properties": {
+          "deliverable": {
+            "const": "docx"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "style"
+        ],
+        "properties": {
+          "style": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "task": {
+            "enum": [
+              "draft",
+              "polish"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "draft"
+          }
+        },
+        "required": [
+          "task"
+        ]
+      },
+      "then": {
+        "properties": {
+          "deliverable": {
+            "enum": [
+              "text",
+              "docx"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "polish"
+          }
+        },
+        "required": [
+          "task"
+        ]
+      },
+      "then": {
+        "properties": {
+          "deliverable": {
+            "enum": [
+              "text",
+              "docx"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "review"
+          }
+        },
+        "required": [
+          "task"
+        ]
+      },
+      "then": {
+        "properties": {
+          "deliverable": {
+            "enum": [
+              "text",
+              "report"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "format"
+          }
+        },
+        "required": [
+          "task"
+        ]
+      },
+      "then": {
+        "properties": {
+          "deliverable": {
+            "enum": [
+              "docx"
+            ]
+          }
+        },
+        "required": [
+          "deliverable"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "diagnose"
+          }
+        },
+        "required": [
+          "task"
+        ]
+      },
+      "then": {
+        "properties": {
+          "deliverable": {
+            "enum": [
+              "text",
+              "report"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "revise"
+          }
+        },
+        "required": [
+          "task"
+        ]
+      },
+      "then": {
+        "properties": {
+          "deliverable": {
+            "enum": [
+              "docx"
+            ]
+          }
+        },
+        "required": [
+          "deliverable"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "deliver"
+          }
+        },
+        "required": [
+          "task"
+        ]
+      },
+      "then": {
+        "properties": {
+          "deliverable": {
+            "enum": [
+              "report"
+            ]
+          }
+        },
+        "required": [
+          "deliverable"
+        ]
+      }
+    }
+  ]
+}

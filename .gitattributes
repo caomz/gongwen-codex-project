@@ -1,0 +1,11 @@
+# Preserve fixed bridge/source bytes across checkouts. No CRLF rewriting.
+* text=auto eol=lf
+*.docx binary
+*.png binary
+*.zip binary
+*.tgz binary
+
+# Imported components have fixed byte hashes; preserve their original CRLF/LF.
+dsh-gongwen-cluster/** -text
+公文结果知识库/** -text
+验收工具/** -text

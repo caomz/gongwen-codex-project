@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "official-doc-writer"
+version = "2.0.1+outcome.1"
+description = "Local Chinese official-document drafting and DOCX layout; human acceptance required"
+requires-python = ">=3.10"
+dependencies = ["python-docx==1.2.0", "lxml==6.1.1", "fonttools==4.63.0"]
+
+[tool.setuptools.packages.find]
+include = ["official_doc_writer*", "scripts*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,15 @@
+filters:
+  and:
+  - file.ext == "md"
+  - note.type == "fact"
+  - '!file.inFolder("99_模板")'
+  - '!file.inFolder("80_合成演示")'
+views:
+- type: table
+  name: 事实台账
+  order:
+  - file.name
+  - note.period_start
+  - note.period_end
+  - note.confirmed
+  - note.source_ref

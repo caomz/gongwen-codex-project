@@ -1,0 +1,29 @@
+{
+  "schema": "resource-layout/1",
+  "mode": "reference-only",
+  "source": "official-doc-writer/references/GBT_9704-2012_党政机关公文格式.md",
+  "source_sha256": "69793fc18fac1cb4faac5ac595e35e0ce4d5a28d90381b48aa100085f0698261",
+  "source_status": "用户附件转写文本，存在排版/OCR痕迹；不认定为权威电子原件或所有条文均已核验。",
+  "general_page_mm": {
+    "width": 210,
+    "height": 297,
+    "top": 37,
+    "left": 28,
+    "text_width": 156,
+    "text_height": 225,
+    "right_derived": 26,
+    "bottom_derived": 35
+  },
+  "clauses": {
+    "5.2.1": "上边37±1mm，左边28±1mm，版心156×225mm",
+    "5.2.2": "如无特殊说明，一般3号仿宋，特定情况可调整",
+    "5.2.3": "一般每面22行、每行28字；不是所有页面的绝对锁定要求",
+    "7.3.1": "标题一般2号小标宋；品牌并非由这些条文指定"
+  },
+  "not_implemented_here": [
+    "不把本参考加载成自动强制排版配置",
+    "不恢复旧脚本25/30mm底边距",
+    "不自动补红头、印章、署名或文号",
+    "印制装订、信函等特殊格式、末页版记等不由此检查证明合规"
+  ]
+}

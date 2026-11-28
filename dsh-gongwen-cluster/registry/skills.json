@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "skills": [
+    {
+      "name": "gongwen-orchestrator",
+      "title": "周期材料送审总控",
+      "description": "需要把本期资料交付为可验收简报或阶段总结时使用。先约定范围，按需调度，汇总来源、候选稿、待核项和验收结果，不替客户确认。",
+      "file": "skills/gongwen-orchestrator/SKILL.md",
+      "contract": "order + context -> checked_plan + candidate_status",
+      "implementation": "planning+local-stage-acceptance",
+      "output_kind": "job",
+      "upstream_ids": []
+    },
+    {
+      "name": "gongwen-intake",
+      "title": "本期事实与授权台账",
+      "description": "需要整理本期资料、授权范围、来源位置和待确认事项时使用。区分本期事实与历史表达偏好，不把旧稿数据搬到本期。",
+      "file": "skills/gongwen-intake/SKILL.md",
+      "contract": "selected_notes + authorized_sources -> order.json + context.json + handoff.json",
+      "implementation": "model-guided",
+      "output_kind": "facts",
+      "upstream_ids": [
+        "dyz"
+      ]
+    },
+    {
+      "name": "gongwen-genre",
+      "title": "简报与阶段总结结构",
+      "description": "约定周期简报或阶段总结的章节、覆盖事项与篇幅时使用。不把普通材料自动升级为正式发文，不负责字号。",
+      "file": "skills/gongwen-genre/SKILL.md",
+      "contract": "confirmed_order + facts -> confirmed_section_outline",
+      "implementation": "model-guided",
+      "output_kind": "outline",
+      "upstream_ids": [
+        "kagura-writing",
+        "dyz",
+        "cycleuser"
+      ]
+    },
+    {
+      "name": "gongwen-draft",
+      "title": "依据事实形成候选稿",
+      "description": "用已确认本期事实与约定提纲形成简报或总结候选稿，逐段登记来源。只起草候选文本，不批准交付、不修改事实台账。",
+      "file": "skills/gongwen-draft/SKILL.md",
+      "contract": "order + context -> document.json + draft-map.json",
+      "implementation": "model-guided",
+      "output_kind": "document",
+      "upstream_ids": [
+        "kagura-writing",
+        "dyz"
+      ]
+    },
+    {
+      "name": "gongwen-review",
+      "title": "事实支持与送审质量审校",
+      "description": "核对候选稿是否被来源支持、是否使用当前口径、是否覆盖约定范围。输出明确问题，不以引用覆盖或格式通过代替事实审校。",
+      "file": "skills/gongwen-review/SKILL.md",
+      "contract": "candidate + source_map -> semantic_findings + blocking_or_advisory",
+      "implementation": "model-guided+local-check",
+      "output_kind": "findings",
+      "upstream_ids": [
+        "liuxiangjian",
+        "dyz"
+      ]
+    },
+    {
+      "name": "gongwen-style",
+      "title": "经确认的表达偏好适配",
+      "description": "用户要求按审阅口味润色或压缩空话时使用。只使用当前有效且经确认的表达规则，保留事实并记录差异。",
+      "file": "skills/gongwen-style/SKILL.md",
+      "contract": "candidate + confirmed_rules -> new_candidate + updated_map + changes",
+      "implementation": "model-guided",
+      "output_kind": "proposal",
+      "upstream_ids": [
+        "liuxiangjian",
+        "lieflat"
+      ]
+    },
+    {
+      "name": "gongwen-layout",
+      "title": "候选稿Word交付排版",
+      "description": "把已审校结构化内容排成可编辑Word普通材料，不改事实。结果产品路径要求本机可用的显式预览字体，缺失即停止。",
+      "file": "skills/gongwen-layout/SKILL.md",
+      "contract": "verified_candidate -> audited_docx_candidate_package",
+      "implementation": "local-tool",
+      "output_kind": "docx",
+      "upstream_ids": [
+        "mizzlelover"
+      ]
+    },
+    {
+      "name": "gongwen-docx-audit",
+      "title": "产物绑定与Word结构诊断",
+      "description": "核对DOCX包完整性、实际内容、输入输出绑定、页脚与字号。与渲染和目标软件检查分开，不输出全面合规认证。",
+      "file": "skills/gongwen-docx-audit/SKILL.md",
+      "contract": "docx + source_binding -> structural_findings + manual_items",
+      "implementation": "local-tool",
+      "output_kind": "findings",
+      "upstream_ids": [
+        "mizzlelover",
+        "kagura-format",
+        "cwyalpha"
+      ]
+    },
+    {
+      "name": "gongwen-revision",
+      "title": "审阅意见分流与候选修订",
+      "description": "处理客户审阅意见，区分事实、口径、表达、版式和新增范围。保留原稿，原生Word修订执行器未接入时不伪造修订完成。",
+      "file": "skills/gongwen-revision/SKILL.md",
+      "contract": "explicit_feedback -> new_candidate_or_rule_proposal (native Word revision unavailable)",
+      "implementation": "external-required",
+      "output_kind": "revision_plan",
+      "upstream_ids": [
+        "linhut",
+        "kagura-format",
+        "cwyalpha"
+      ]
+    },
+    {
+      "name": "gongwen-release",
+      "title": "客户交付验收与效果记录",
+      "description": "准备交付送审候选包时汇总正文、来源、待核事项和修改说明。客户验收绑定精确版本，效果按实际任务计量，不承诺省时比例。",
+      "file": "skills/gongwen-release/SKILL.md",
+      "contract": "checked_package + explicit_human_review -> version_bound_acceptance_declaration",
+      "implementation": "model-guided+local-check",
+      "output_kind": "manifest",
+      "upstream_ids": []
+    }
+  ]
+}

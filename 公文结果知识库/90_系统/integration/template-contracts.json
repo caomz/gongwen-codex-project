@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0",
+  "templates": [
+    {
+      "template": "99_模板/01_单位工作档案.md",
+      "type": "profile",
+      "automatic_export": true,
+      "roles": [
+        "gongwen-orchestrator",
+        "gongwen-intake"
+      ],
+      "properties": [
+        "authority_reference",
+        "authorized_by",
+        "classification",
+        "created",
+        "demo",
+        "environment_confirmed",
+        "id",
+        "kb_schema",
+        "model_route",
+        "org_id",
+        "profile_id",
+        "tags",
+        "type",
+        "version"
+      ]
+    },
+    {
+      "template": "99_模板/02_来源登记.md",
+      "type": "source",
+      "automatic_export": true,
+      "roles": [
+        "gongwen-intake"
+      ],
+      "properties": [
+        "allowed_model_routes",
+        "authorization_ref",
+        "authorized",
+        "classification",
+        "created",
+        "demo",
+        "extraction_reviewed",
+        "id",
+        "kb_schema",
+        "org_id",
+        "origin_reference",
+        "original_format",
+        "profile_id",
+        "sha256",
+        "source_path",
+        "tags",
+        "type"
+      ]
+    },
+    {
+      "template": "99_模板/03_本期事实.md",
+      "type": "fact",
+      "automatic_export": true,
+      "roles": [
+        "gongwen-intake",
+        "gongwen-review"
+      ],
+      "properties": [
+        "confirmed",
+        "confirmed_by",
+        "created",
+        "critical",
+        "demo",
+        "id",
+        "kb_schema",
+        "org_id",
+        "period_end",
+        "period_start",
+        "profile_id",
+        "quote_occurrence",
+        "source_ref",
+        "tags",
+        "type"
+      ]
+    },
+    {
+      "template": "99_模板/04_有效口径.md",
+      "type": "rule",
+      "automatic_export": true,
+      "roles": [
+        "gongwen-genre",
+        "gongwen-review"
+      ],
+      "properties": [
+        "basis_ref",
+        "confirmed_by",
+        "created",
+        "demo",
+        "id",
+        "kb_schema",
+        "kind",
+        "material_types",
+        "org_id",
+        "profile_id",
+        "rule_key",
+        "status",
+        "tags",
+        "type",
+        "valid_from",
+        "valid_until"
+      ]
+    },
+    {
+      "template": "99_模板/05_表达偏好.md",
+      "type": "rule",
+      "automatic_export": true,
+      "roles": [
+        "gongwen-style",
+        "gongwen-review"
+      ],
+      "properties": [
+        "basis_ref",
+        "confirmed_by",
+        "created",
+        "demo",
+        "id",
+        "kb_schema",
+        "kind",
+        "material_types",
+        "org_id",
+        "profile_id",
+        "rule_key",
+        "status",
+        "tags",
+        "type",
+        "valid_from",
+        "valid_until"
+      ]
+    },
+    {
+      "template": "99_模板/06_交付规范.md",
+      "type": "delivery_spec",
+      "automatic_export": true,
+      "roles": [
+        "gongwen-genre",
+        "gongwen-layout",
+        "gongwen-docx-audit"
+      ],
+      "properties": [
+        "confirmed",
+        "confirmed_by",
+        "created",
+        "demo",
+        "id",
+        "kb_schema",
+        "material_types",
+        "max_chars",
+        "max_revisions",
+        "org_id",
+        "preview_font",
+        "profile_id",
+        "section_ids",
+        "section_titles",
+        "tags",
+        "target_editor",
+        "template_id",
+        "type"
+      ]
+    },
+    {
+      "template": "99_模板/07_历史范文.md",
+      "type": "sample",
+      "automatic_export": false,
+      "roles": [
+        "gongwen-intake",
+        "gongwen-style"
+      ],
+      "properties": [
+        "approved_rule_refs",
+        "authorized",
+        "created",
+        "demo",
+        "id",
+        "kb_schema",
+        "material_types",
+        "org_id",
+        "profile_id",
+        "reference_period",
+        "source_ref",
+        "tags",
+        "type",
+        "usage"
+      ]
+    },
+    {
+      "template": "99_模板/08_任务订单.md",
+      "type": "task",
+      "automatic_export": true,
+      "roles": [
+        "gongwen-orchestrator"
+      ],
+      "properties": [
+        "audience",
+        "confirmed_by",
+        "created",
+        "delivery_ref",
+        "demo",
+        "fact_refs",
+        "id",
+        "kb_schema",
+        "material_type",
+        "org_id",
+        "pending_refs",
+        "period_end",
+        "period_start",
+        "profile_id",
+        "profile_ref",
+        "purpose",
+        "rule_refs",
+        "scope_confirmed",
+        "source_refs",
+        "tags",
+        "type"
+      ]
+    },
+    {
+      "template": "99_模板/09_待确认问题.md",
+      "type": "pending",
+      "automatic_export": true,
+      "roles": [
+        "gongwen-intake",
+        "gongwen-review"
+      ],
+      "properties": [
+        "created",
+        "demo",
+        "id",
+        "kb_schema",
+        "org_id",
+        "profile_id",
+        "severity",
+        "tags",
+        "type"
+      ]
+    },
+    {
+      "template": "99_模板/10_改稿反馈.md",
+      "type": "feedback",
+      "automatic_export": false,
+      "roles": [
+        "gongwen-revision",
+        "gongwen-style"
+      ],
+      "properties": [
+        "case_id",
+        "category",
+        "confirmed_by",
+        "context_sha256",
+        "created",
+        "decision",
+        "demo",
+        "id",
+        "kb_schema",
+        "manifest_sha256",
+        "org_id",
+        "profile_id",
+        "proposed_rule_ref",
+        "tags",
+        "type"
+      ]
+    },
+    {
+      "template": "99_模板/11_客户验收.md",
+      "type": "acceptance",
+      "automatic_export": false,
+      "roles": [
+        "gongwen-release"
+      ],
+      "properties": [
+        "all_pages_checked",
+        "case_id",
+        "created",
+        "current_terms",
+        "decision",
+        "demo",
+        "editable_in_target",
+        "facts_supported",
+        "id",
+        "kb_schema",
+        "manifest_sha256",
+        "org_id",
+        "pending_resolved",
+        "profile_id",
+        "reviewed_at",
+        "reviewer_declaration",
+        "scope_complete",
+        "tags",
+        "target_editor",
+        "text_complete",
+        "type",
+        "unresolved_critical"
+      ]
+    },
+    {
+      "template": "99_模板/12_效果实验.md",
+      "type": "experiment",
+      "automatic_export": false,
+      "roles": [
+        "gongwen-orchestrator",
+        "gongwen-release"
+      ],
+      "properties": [
+        "accepted",
+        "arm",
+        "created",
+        "critical_errors",
+        "demo",
+        "draft_minutes",
+        "id",
+        "kb_schema",
+        "layout_minutes",
+        "measurement_recorded",
+        "model_id",
+        "operator_id",
+        "org_id",
+        "prepare_minutes",
+        "profile_id",
+        "quality_score",
+        "repeat_payment_observed",
+        "revenue",
+        "revise_minutes",
+        "revision_rounds",
+        "rework_minutes",
+        "setup_allocation_count",
+        "setup_minutes",
+        "supplier_hourly_cost",
+        "supplier_minutes",
+        "tags",
+        "task_fingerprint",
+        "task_key",
+        "type",
+        "variable_cost",
+        "verify_minutes"
+      ]
+    },
+    {
+      "template": "99_模板/13_定稿归档.md",
+      "type": "archive",
+      "automatic_export": false,
+      "roles": [
+        "gongwen-release"
+      ],
+      "properties": [
+        "acceptance_record_ref",
+        "archive_status",
+        "case_id",
+        "created",
+        "demo",
+        "final_issue_approval",
+        "id",
+        "kb_schema",
+        "manifest_sha256",
+        "org_id",
+        "profile_id",
+        "retention_review_date",
+        "tags",
+        "type"
+      ]
+    },
+    {
+      "template": "99_模板/14_规则变更记录.md",
+      "type": "rule_change",
+      "automatic_export": false,
+      "roles": [
+        "gongwen-revision",
+        "gongwen-intake"
+      ],
+      "properties": [
+        "actor_declaration",
+        "confirmed_at",
+        "created",
+        "demo",
+        "id",
+        "kb_schema",
+        "new_version",
+        "operation",
+        "org_id",
+        "previous_version",
+        "profile_id",
+        "receipt_ref",
+        "rule_ref",
+        "tags",
+        "type"
+      ]
+    }
+  ]
+}

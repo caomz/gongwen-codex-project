@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gongwen:outcome-feedback:1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "context_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "manifest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "operation": {
+      "enum": [
+        "add",
+        "revoke"
+      ]
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+        },
+        "kind": {
+          "enum": [
+            "terminology",
+            "style",
+            "delivery"
+          ]
+        },
+        "key": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "confirmed",
+            "revoked"
+          ]
+        },
+        "valid_from": {
+          "type": "string",
+          "format": "date"
+        },
+        "valid_until": {
+          "type": "string",
+          "format": "date"
+        },
+        "material_types": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "brief",
+              "period_summary"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 2
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "key",
+        "value",
+        "status",
+        "valid_from",
+        "valid_until",
+        "material_types",
+        "reason"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "context_sha256",
+    "manifest_sha256",
+    "operation",
+    "rule"
+  ]
+}

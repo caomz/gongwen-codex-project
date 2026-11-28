@@ -1,0 +1,6 @@
+- insert:
+    - id: gongwen-cluster
+      name: dsh-gongwen-cluster
+      config:
+        # Empty means all built-in roles. No external sources are enabled by default.
+        enabledSkills: []

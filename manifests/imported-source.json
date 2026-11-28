@@ -1,0 +1,800 @@
+{
+  "source_archive": "公文Skills与Obsidian知识库-配套交付-v0.2.0-alpha.2.zip",
+  "source_sha256": "634b58a0dadfa00d5727f31e03081d36afb23d6d9e94a934c5d5ca76b97abdf6",
+  "cluster_version": "0.2.0-alpha.2",
+  "vault_version": "0.1.1",
+  "files": [
+    {
+      "path": "dsh-gongwen-cluster/CHANGELOG.md",
+      "sha256": "e41bd209a2c11019fd5bbe3f01736541322badc4ec64ad22d0f41bd8dc32c1fc"
+    },
+    {
+      "path": "dsh-gongwen-cluster/LICENSE",
+      "sha256": "e6f2f978718a462194c849a44867f318a0b2609c037a9f982ec95129dcf0e4d6"
+    },
+    {
+      "path": "dsh-gongwen-cluster/README.md",
+      "sha256": "5c7c04d56f16821c3f7ccbc8ce990c766f3dad46634286e2c65f934a52358ba9"
+    },
+    {
+      "path": "dsh-gongwen-cluster/SECURITY.md",
+      "sha256": "7bcee593b9d3a7f9cc17de199c4c0d8ef76c84d65bf96795022c99c436c37ddc"
+    },
+    {
+      "path": "dsh-gongwen-cluster/SOURCE_SHA256SUMS",
+      "sha256": "835a0e73b52d5c60f88399d6a99afd8c947a22c7908d74e92c8643bded1c3552"
+    },
+    {
+      "path": "dsh-gongwen-cluster/TEST_REPORT.md",
+      "sha256": "4411f0738b36ff8f39b7c76194120828fd32ca545eb16813969e47781eab6942"
+    },
+    {
+      "path": "dsh-gongwen-cluster/THIRD_PARTY_NOTICES.md",
+      "sha256": "f5ed5d2318f65ff463906d5e75a278dd0a60c2813822837798af3aeffac6691b"
+    },
+    {
+      "path": "dsh-gongwen-cluster/cordis.patch.yml",
+      "sha256": "b7b0fc94da51bf97d06bff8c4296c16ae64249ec9071a174d43980dac04c5c05"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/ARCHITECTURE.md",
+      "sha256": "b0976e120a3af9edbd095624e229ab138c0302eeb2495009ed3209ed150da12c"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/DEVELOPMENT.md",
+      "sha256": "af1efd9e756fb490cc39ab6a19dcda831961ab1c63cf9d34e223722b2dce1f3f"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/FIXES-alpha.2.md",
+      "sha256": "d75ed413a7b05bc6cb7511f2ca7e01f0ec6f736fae755b323c42b1e7d1812b8b"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/HISTORY-TEST_REPORT-0.2.0-alpha.1.md",
+      "sha256": "d9ea8e208155f17129ca02fea15bb8f40448da4ba004d1484bb719ad1b72647d"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/KNOWLEDGE_WORKFLOW.md",
+      "sha256": "049bf28114bcf2e0adc24bffbbe6a5e6b115c7bc722ef85d055cdb4691e9ac81"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/MIGRATION-0.2.md",
+      "sha256": "0ab58cdc31f21e4e0be8559267d2fa2856879d9d3e82fdc789e67bf087636877"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/OUTCOME_WORKFLOW.md",
+      "sha256": "a6a5e1b1538627e01555c638d23370ec16af5b2c8c389643e2aaed4dd6c575a5"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/PILOT_PLAYBOOK.md",
+      "sha256": "6967bccb014812c23016f6c5eefddb07aef19eeb11e2b95dd968990c063a2481"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/PUBLISHING.md",
+      "sha256": "1f59ecf6e6ebd12633537b29a3aff80699509ac23fb4fe47d1d4b2d89be64861"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/UPSTREAM_INTEGRATION.md",
+      "sha256": "4787f0f2591a634befe32f1a596f8066a0d4c767b43588496e977545c13ee0ab"
+    },
+    {
+      "path": "dsh-gongwen-cluster/docs/WORKFLOW.md",
+      "sha256": "6a36af9fd47b8ed6b20f2db605c3fd66f3a69976dc31007bb1d770db209e2993"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/document.json",
+      "sha256": "54e064977e344c295103a0d0429ba5db2a119e677dd5fe531baa001506ef351b"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/outcome-demo/README.md",
+      "sha256": "db553474d7bb82144d1ee242a350970e1375189f074afff17e267af65cbced56"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/outcome-demo/context.json",
+      "sha256": "6f3cd506ae678ac6cef91a522d4f730523d722ac23f92f724a5f260e12704205"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/outcome-demo/document.json",
+      "sha256": "e02e0437d24a6a210d83e86c252a694b122167923704b4eebeecb4c7117bc4ac"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/outcome-demo/draft-map.json",
+      "sha256": "5a34a750dc5006255001074ac8a463bdd597163b04bcc0634d6a3c125fc15f2d"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/outcome-demo/order.json",
+      "sha256": "80190e514c0c032b25d425aae82bb9b992b76adba2fbb49d43955728a2d7344f"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/outcome-demo/sources/weekly.txt",
+      "sha256": "21b9edf312df6045d50195629cc4a7252d2cdcb62d0adc5ed25333494e6248bc"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/outcome-demo/synthetic-metrics.json",
+      "sha256": "8f0d8081a0367bd01ae12174082d625ef34cb934224626398fcf609a1c324cec"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/task-draft.json",
+      "sha256": "377fcd50b32cf6d92d7b945fba31323a3dc9c5f3a2e09a562ff145e8e3cb7912"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/task-format.json",
+      "sha256": "a022785a30667c5b070f93c98eaf31991539fbf756a5f1b65f84f303b691626e"
+    },
+    {
+      "path": "dsh-gongwen-cluster/examples/task-revise.json",
+      "sha256": "91df7631a7d61df8919876354781ec929be3902a53f6ecaa9282582304707086"
+    },
+    {
+      "path": "dsh-gongwen-cluster/index.mjs",
+      "sha256": "6ad079d4ab890cd6fae67ee52895e9ac2e7c4963f765a9192c930c1dd4efecdc"
+    },
+    {
+      "path": "dsh-gongwen-cluster/locale/en.json",
+      "sha256": "3e065f7c1341edb3f0a1dd75eff048d2ae93ec2f03bf073a4af64b027e7ed868"
+    },
+    {
+      "path": "dsh-gongwen-cluster/locale/zh.json",
+      "sha256": "6db4cfd425888d65e18967115240d869c52f6d931ffef342bcb21e7d94cbebfc"
+    },
+    {
+      "path": "dsh-gongwen-cluster/market/README.md",
+      "sha256": "09f721e4e4777f1a99496e39926ceb9ab10cbb22bf6aca7def11b2d653a6d2db"
+    },
+    {
+      "path": "dsh-gongwen-cluster/package.json",
+      "sha256": "5d737cbf816d970994e9be75d28311cd8a306e6143181baac6a7101905b4dbec"
+    },
+    {
+      "path": "dsh-gongwen-cluster/registry/knowledge-base.json",
+      "sha256": "547cda1825539983f32eb6f7b66ecca7fb8bd9ae8515d0b78b034c39b4752610"
+    },
+    {
+      "path": "dsh-gongwen-cluster/registry/release-readiness.json",
+      "sha256": "4e459039c3501825c0e372dbd906001ff715889e98aa2e05bc4bbbb45f0ba392"
+    },
+    {
+      "path": "dsh-gongwen-cluster/registry/skills.json",
+      "sha256": "3f3e1ce72ce1fa2d291bb8d658655626e011db6bf328710ad8871ea25debdca7"
+    },
+    {
+      "path": "dsh-gongwen-cluster/registry/upstreams.json",
+      "sha256": "bb5650908601c3a303b681b49c3a24800e965a4f6c744b903e52917949d61605"
+    },
+    {
+      "path": "dsh-gongwen-cluster/registry/vendor-lock.json",
+      "sha256": "fbd708c2c586d3a248dd8bbf4eb1ad8aa7c200c7eb3adcc3d18aeb2de45ee329"
+    },
+    {
+      "path": "dsh-gongwen-cluster/requirements-dev.txt",
+      "sha256": "dc33e761f4df3f052e58791aad2a8eeb4e3b4049e526120cad44c72fb53e33eb"
+    },
+    {
+      "path": "dsh-gongwen-cluster/requirements.txt",
+      "sha256": "a04086f407cd1fa21455e0e2e42c5f9afbc435c75e2511926f0ca5ef6b475591"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/document.schema.json",
+      "sha256": "ce35d4862c2fc381964e6f30d9a57532f37b70d13faffabdf8ecfc1470c17d4e"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/outcome-context.schema.json",
+      "sha256": "330bf6d0a4f5889067964895ce75c71701309f7bd2b4665c8e1b4f06279632f7"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/outcome-feedback.schema.json",
+      "sha256": "5ecf6208fbf9b3e34f87e8c7f3c652bc86f6f0778613571a861ae63aa6fa4541"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/outcome-human-review.schema.json",
+      "sha256": "e18e19fb0a30a9c68d04d501f7879074df27ce764587c6a8bcef8d556e04faa3"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/outcome-map.schema.json",
+      "sha256": "98907667ca966b597a6aec81c66a86e08affb4afd6321242fef9c095d719c6ac"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/outcome-metrics.schema.json",
+      "sha256": "9af3a5bdbd9b020e82aab1ebacdaf24217daea906225acdf4ade2a200d828c97"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/outcome-order.schema.json",
+      "sha256": "09a1dd23fea2ea4f615c8d9e08bb1aaa2c004fe6bfbb3f31d3ef07e673545e01"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/stage-result.schema.json",
+      "sha256": "02bde4d035c6652c3bba9b18c55fb5e7b1a18e7f7485a34ee83ee32a9bda51c0"
+    },
+    {
+      "path": "dsh-gongwen-cluster/schemas/task.schema.json",
+      "sha256": "9e4611077b3298b3c1483c9137ea29c8623e25362b271a8eff2d5510ff786be0"
+    },
+    {
+      "path": "dsh-gongwen-cluster/scripts/cluster.py",
+      "sha256": "d536be98ef90adc5b2cd7cbd11752fa25959cd21d6951e6d467fe4c4b6ec6a1b"
+    },
+    {
+      "path": "dsh-gongwen-cluster/scripts/content_binding.py",
+      "sha256": "6ebf2af662511e9da09fefed3c41a53d684e2d7f927dfde47d7e4078cc50e461"
+    },
+    {
+      "path": "dsh-gongwen-cluster/scripts/knowledge.py",
+      "sha256": "9320fcf8e766a201b4975e0fd69e5098ed7b33c6d707f65ea06de38defe42455"
+    },
+    {
+      "path": "dsh-gongwen-cluster/scripts/make_market_index.py",
+      "sha256": "215a9483e7ba1d98b58cb979b9c0b3ea76f2a6c3e68a662515fea16931955a2b"
+    },
+    {
+      "path": "dsh-gongwen-cluster/scripts/outcome.py",
+      "sha256": "71c8f45e41727555b48fa589ab7eeaa8d2f44bf91e83691ea883d95674e33d19"
+    },
+    {
+      "path": "dsh-gongwen-cluster/scripts/workflow.py",
+      "sha256": "ec75124be2e76159d6458fad828696a31aaa04e1c058a23575030ec7eebada20"
+    },
+    {
+      "path": "dsh-gongwen-cluster/shared/contracts.md",
+      "sha256": "e99d1bf10a27390ada914c4b66432f30630d1310e3c17fa993c6f321a748b4d8"
+    },
+    {
+      "path": "dsh-gongwen-cluster/shared/knowledge-contracts.md",
+      "sha256": "d9534f9fc5679f34a5493a90c68f2ef838e28dc7d08a864782c0a7a387257963"
+    },
+    {
+      "path": "dsh-gongwen-cluster/shared/outcome-contracts.md",
+      "sha256": "59a2642af85ea4353739b1716b187da86d68b4ed972564681fd12987d78afb8a"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-docx-audit/SKILL.md",
+      "sha256": "033b1ec76ec3c95b0caeb98a06087c7eefb517c0d79dbadbe244a75d6ecbe08f"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-draft/SKILL.md",
+      "sha256": "711ca4549c295aeed9280c108876ba75ab570220cb328296b3b4d15e6bc51948"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-genre/SKILL.md",
+      "sha256": "e4b4a9512e30ce1158bb166d80e9bfc74396e3e92f904c953018555521e2deaa"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-intake/SKILL.md",
+      "sha256": "546ead200db051f27c0dba1841708b1660cae76ee38fb8f4955b944ca9e3d95a"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-layout/SKILL.md",
+      "sha256": "a60fc9f90fe30bb89bd0e699c6d05980f4989f5a668d0a421ee5167100794860"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-orchestrator/SKILL.md",
+      "sha256": "a9cb08d54fe26155914d239ee15a52a8be27d418a8e85fc9fa1722619deaf864"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-release/SKILL.md",
+      "sha256": "3063de0eadf73e3051bfaa9d9e981c43dd3b8bbb303cf35ba0f2dd4bfb828150"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-review/SKILL.md",
+      "sha256": "2b8e12fb96eaba98fcd4931277bacf4faf020bf77d5196d6c64d334a27ef8d31"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-revision/SKILL.md",
+      "sha256": "ad4d17b685687434e62810df295f81f3b79813c06814a97b9cacd78ea7875dc4"
+    },
+    {
+      "path": "dsh-gongwen-cluster/skills/gongwen-style/SKILL.md",
+      "sha256": "7d0e102940245a32866f3a77482a1fe05effe7b6c756a32b7fdc64c7e0a984f6"
+    },
+    {
+      "path": "dsh-gongwen-cluster/src/provider.mjs",
+      "sha256": "63fdbf43e44d942d6e9ee9b354c69070712551c169268eea6060d6676d95777c"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/conftest.py",
+      "sha256": "84e0bfdf4abb515fa0cd0c5deedd5a0313b655a8ed257e2660124a91d2c1ef58"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/knowledge-provider.test.mjs",
+      "sha256": "af6157a3e8521e9aed9342e4417b14290f1959128a161a846111d0b5358e0d67"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/provider.test.mjs",
+      "sha256": "cb9d92b7e6d18cc37c9297aedbb0da4a896b5b5816e94b1c5ebc7f172d387ddb"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/test_cluster.py",
+      "sha256": "69bfa7ad8d28ac42f42545be2be712692b0e5e8a37dc794e3fc9567d2e0e5272"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/test_cross_validation.py",
+      "sha256": "daa330f4483f02a9d7e7c711eca597ce18df2bc600f4a0fcefe9582670acbc88"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/test_hardening.py",
+      "sha256": "e8e9c1c322fb337ec74fc3fb377a88f09e09c39ed3983ab073c75cd00f068a06"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/test_outcome.py",
+      "sha256": "9bff349014286142a477d706f2cd1a2fa7038a3a8d1a290065d6cbf343baf135"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/test_outcome_pairing.py",
+      "sha256": "16442dcc34548745c5d327de5a385074d1729bfc21e9cfb34bc9da5483a75efd"
+    },
+    {
+      "path": "dsh-gongwen-cluster/tests/test_release_gates.py",
+      "sha256": "932cda2bf89f48f70bef0a95d4c481faf1fe6f7445717585658276759a184466"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/CHANGELOG.md",
+      "sha256": "7e1aae5e56b3615cd292bf8a76ae2fdbc5368006d1849945ff7c28bc6a32467b"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/LICENSE",
+      "sha256": "e6f2f978718a462194c849a44867f318a0b2609c037a9f982ec95129dcf0e4d6"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/MIGRATION.md",
+      "sha256": "fe91c48125b6c2cbded1cab4026d9f6b6c7ae625bc27fdaa394dc36c981a563b"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/PROVENANCE.json",
+      "sha256": "2cbbc003ccbe365eb7d15b229362d2ea7d186033b5b0e3c14ea45c36a1fcfb98"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/README.md",
+      "sha256": "80d0bee30fd34d0e418d551b73902b6f94b7ec2d98de817eb262d66711bec7c6"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/SECURITY.md",
+      "sha256": "04ca604acdce061363f11c8000d5f5e5aa12f5f0c0b34d57ca768799bd55d120"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/SKILL.md",
+      "sha256": "68483c578e97c84d895ea98d001a0a1f39bb2c8171c607d97c482e2dcfbc822a"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/_meta.json",
+      "sha256": "6c6b731b7c439fe665def561bfcc2fde5769df3c81febcfbae60de4fcff93b5f"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/document_generator.py",
+      "sha256": "c05e045e2706619a779999833a9b0a5fada827e396ce4851186e247bbb8958f4"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/examples/general_notice.json",
+      "sha256": "b1849558b78c168682966c84496126230ee02fa1c8889bc48fa01f3a3bbee68c"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/examples/legacy_notice.json",
+      "sha256": "99d192217db9b39b4895fb8c0f9f8a46f010c21dbebdd3a9d7aec7429602c4fa"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/examples/material_notice.json",
+      "sha256": "54e064977e344c295103a0d0429ba5db2a119e677dd5fe531baa001506ef351b"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/examples/upward_request.json",
+      "sha256": "c5017af3ba1cd5018b3673ce97260a3b1ca8d72d8bec69e061f4f969c69c460e"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/examples.md",
+      "sha256": "3cbc58c3e6bd98626c8f37861f57bbbcb52d2227c36b8ef11f4d3d2ba678410c"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/fonts/README.md",
+      "sha256": "25df19e095423d6c1fd609559a9d054ab504741b8bd219dfddba40dc622aeae7"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/official_doc_writer/__init__.py",
+      "sha256": "ec9d698f75a60938293df0234907576c17d0770b1d792cced5f4a071385f76fa"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/official_doc_writer/checks.py",
+      "sha256": "677fb05f3ef5c286c320da3f25af3a85fe0a4cb7eb32e636ce964c0ce5c770f1"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/official_doc_writer/cli.py",
+      "sha256": "ffdfd7bd6c9f7b1fbfed1942b8e0a13e096c4309aaf41b7e568ff92b8a8698fe"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/official_doc_writer/files.py",
+      "sha256": "dae291ba6ad7c15af9389ddfeed9b073702f5f434565c5fbe3007f49c461db7a"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/official_doc_writer/fonts.py",
+      "sha256": "bd6c9af5c36bc59180127efd6d0dbd8f6662e2f42978852710af660144535cff"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/official_doc_writer/generator.py",
+      "sha256": "1b5a2d8fd59cc6e0da1f1c5cecf514424278b9484bf0681d4e7c2ca01cd626f8"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/official_doc_writer/model.py",
+      "sha256": "5324c79d5797f019964d0fb7820cec24272c7249f0a7ba558b37a6d1d0626d9d"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/pyproject.toml",
+      "sha256": "304a102a327453853a0f6bcd00874b71cc3c85f45f338b6a8b430ab945cdcbb9"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/references/GBT_9704-2012_党政机关公文格式.md",
+      "sha256": "1d462c57ce39c3ac81078c2fe8f8b6b61129a446aba8827c8c89e141ff89f549"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/requirements-dev.txt",
+      "sha256": "657be079eb1c6b3c99025601c681d51adce24dc780d985a92ad478b7936e1f18"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/requirements.txt",
+      "sha256": "8694982cb0a643b4396e48e9665b04293d5deaef33899c028f2eb0bf984642da"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/rules/document-types.json",
+      "sha256": "f1da75a4704b3c6d66c5b94f4a835c0d8f6448cb2717ea907bc35187d823bd5e"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/rules/layout-matrix.md",
+      "sha256": "3114c52877d247f94b0cad65e842df21e1b565744f9d7404a13ee338da571250"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/rules/writing.md",
+      "sha256": "f3511bc30ac3abb6d9df653609cf05e66b03425a849ad4bdb2478f2db7f2c8c6"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/schemas/document.schema.json",
+      "sha256": "ce35d4862c2fc381964e6f30d9a57532f37b70d13faffabdf8ecfc1470c17d4e"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/__init__.py",
+      "sha256": "282b64e8aa65bcfaa76ef732fbb68d6c71b8f90200968b185faa324da9466650"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/check_docx.py",
+      "sha256": "6aa6453aec374bbcd1969d3164715a4e09dc787cdbd1004bd2b8a66d88914fbd"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/dialog_manager.py",
+      "sha256": "b54b9fc304a4c8cdab0d225f11227a4a0348018d16ea68373824605f43056bc3"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/doctor.py",
+      "sha256": "0c0088f5e1908b192273eb452218116d3e4dced1a1dfb0291b84b500b2c37e4c"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/generate.py",
+      "sha256": "45db7e737b33f364b2439f459dc411925ae808be3ea8a665ac6e2c9dbaad10dc"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/generate_official_doc.py",
+      "sha256": "8053c36e436c173814c721fae7f0be1c79492e0f03b7570ce6818ec193e3acc8"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/install_fonts.py",
+      "sha256": "e50f38c714ff862d6f8bdf07bcbfaa740a35050f0a6dcd78e01f2e8d00be949a"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/smart_prompts.py",
+      "sha256": "6e83a517fe365e1b15e80ba176e560b46d239cb4bd1670c43059d6f058ad4dd1"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/scripts/validate.py",
+      "sha256": "d3ea38ee55e1500d4deffa93eb7c2c73b545b6d87905c555a8f1d47469b12580"
+    },
+    {
+      "path": "dsh-gongwen-cluster/vendor/official-doc-writer/tests/test_regressions.py",
+      "sha256": "e77956f9084be66558b410751fb400571a1401eefb1dde6a49fc2c322bc598dc"
+    },
+    {
+      "path": "公文结果知识库/.gitignore",
+      "sha256": "a82b6f8c33000f42a4905c2d8304b23fa6ad16fd327c69247d48a40202fcaa4d"
+    },
+    {
+      "path": "公文结果知识库/.obsidian/app.json",
+      "sha256": "4451fc8bf8a8edd0b3d0ab0386980a7447a387912a3efeff4c6f85025ed6523b"
+    },
+    {
+      "path": "公文结果知识库/.obsidian/community-plugins.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "公文结果知识库/.obsidian/core-plugins.json",
+      "sha256": "a43fd8974fb642cd94c2bcbf79178d37afc27b4f8d5cb0b5fba9e9cd14b28918"
+    },
+    {
+      "path": "公文结果知识库/.obsidian/templates.json",
+      "sha256": "895c28e56c90abd5dbf21016d7a0050ef5ba1a2f6799af3d3505be1e106361bc"
+    },
+    {
+      "path": "公文结果知识库/.obsidian/types.json",
+      "sha256": "857753713028bf9cb7cf9890d953ed80de3fc355d16836a8b796cc89512db2e0"
+    },
+    {
+      "path": "公文结果知识库/00_工作台/事实台账.base",
+      "sha256": "992ff00a335d739c45b3c39984653b01a81159109bc4de898a7b7970573fe7dd"
+    },
+    {
+      "path": "公文结果知识库/00_工作台/任务看板.base",
+      "sha256": "e431291e0009aa0828fa2400a5b061b75a2aaf1a0efe9d2512f20040823328e2"
+    },
+    {
+      "path": "公文结果知识库/00_工作台/字段与模板指南.md",
+      "sha256": "16c13bfe8e485306104414b2e28c9e65aa3267e748f9f13f8c9e1dadda68fdec"
+    },
+    {
+      "path": "公文结果知识库/00_工作台/快速开始.md",
+      "sha256": "82e163b22284c2385abc3a9c5b910d5bdb1e389b048f1671274551d019b5eae6"
+    },
+    {
+      "path": "公文结果知识库/00_工作台/操作与维护.md",
+      "sha256": "56e840e168b93c179b1569715e4388c7ed0b3df9f084c47b244e65c12979e979"
+    },
+    {
+      "path": "公文结果知识库/00_工作台/规则台账.base",
+      "sha256": "6f71709a07a545ce551999aeca8e19f4f7bca348930deb53e4df1bd2e98ad570"
+    },
+    {
+      "path": "公文结果知识库/00_工作台/首页.md",
+      "sha256": "0361211b515b395b9ebef95bc8da66294e0c6e9c637cb3e1cf4c04ab7ebe7537"
+    },
+    {
+      "path": "公文结果知识库/01_单位/README.md",
+      "sha256": "637d71bbff65c65188f29e6db38e18e7fb0cddd7f34b26fb8a2dec64f25e134f"
+    },
+    {
+      "path": "公文结果知识库/02_来源/README.md",
+      "sha256": "252167f80f2ff1fd0925d0fc8da75067991b59a34fcaf5f6b2079894aebfde7f"
+    },
+    {
+      "path": "公文结果知识库/03_事实/README.md",
+      "sha256": "429c3a08a10d9bece57c2f83f896e7a273ce546f8e1c7a915c99cc7c409eb935"
+    },
+    {
+      "path": "公文结果知识库/04_口径/README.md",
+      "sha256": "e1e1fe17bd3aefec0068e0a5637df9905d89a20170453653391ebd4f668c16fa"
+    },
+    {
+      "path": "公文结果知识库/05_偏好/README.md",
+      "sha256": "5fc7fe71e6b2e10ad6945b1e90226cb6fa7e6103f6f3db20c04b243c1e4d6278"
+    },
+    {
+      "path": "公文结果知识库/06_范文/README.md",
+      "sha256": "5baf00726719befa0650667f857b6de9b67cc3dc10a95a548eb17e2389c8bc0d"
+    },
+    {
+      "path": "公文结果知识库/07_任务/README.md",
+      "sha256": "6bae9de088e76762a13e4b00e07eef76ea182449297c54165025e54981f2b578"
+    },
+    {
+      "path": "公文结果知识库/08_反馈/README.md",
+      "sha256": "87ecd0ae297d4d678db386edfc185172fe2162e9a1f9fdf5de3241ebe9db03ee"
+    },
+    {
+      "path": "公文结果知识库/09_验收/README.md",
+      "sha256": "f7901b18f2d072255749c5445fba9edce46f212097295c3583185daa748ffde7"
+    },
+    {
+      "path": "公文结果知识库/10_实验/README.md",
+      "sha256": "f59a14d9b317dae6061e3b143c291c8a82f8adc6ea1db2d41f0ebc0d48ac4443"
+    },
+    {
+      "path": "公文结果知识库/11_规范/README.md",
+      "sha256": "baf83f08e4c12411ced82c28de8dea9e137c54d1b46c7fa980554f5f1e213a47"
+    },
+    {
+      "path": "公文结果知识库/12_待核/README.md",
+      "sha256": "c0fcb74dc46229c814d38efbf27a2b6f7d109f29ba7fbb35df4b854cbd692cb5"
+    },
+    {
+      "path": "公文结果知识库/60_归档/README.md",
+      "sha256": "32e0dcbb00745ca99c78a07812a6927f6ef7c25891edbb172e5d850a4e9bc88f"
+    },
+    {
+      "path": "公文结果知识库/70_导出/README.md",
+      "sha256": "ad84398fc448e46eb137fd6ab9e645b6d86fec900062ff2eb6f5582a60bb6fb2"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/01_单位/DEMO-单位.md",
+      "sha256": "eb08ac938ab4c531a50428a44eac5a59e57bd3a0af4881f4804002aa02eaca4b"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/02_来源/S1.md",
+      "sha256": "baf3e71024fa48d7db12ad2a7bd5d7fd45de9bcaa5d8cdaccc645d1fade818a9"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/02_来源/原文/weekly.txt",
+      "sha256": "21b9edf312df6045d50195629cc4a7252d2cdcb62d0adc5ed25333494e6248bc"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/03_事实/F1.md",
+      "sha256": "8bb3beec758bd75986f1a547a4f8ee62d0998fba9310028cf3a1f20bb49e5fd3"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/03_事实/F2.md",
+      "sha256": "f40e9408d68111e9a273967f6bda54df83ad277e60b1fee70c41f5ed8ae64366"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/03_事实/F3.md",
+      "sha256": "37d1ed5c89ff4fd689a8017381e5dbd432d2515002241882795ed091b59e2bf8"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/05_偏好/R1.md",
+      "sha256": "10ff1a83c176588c9f0ddef94840196cf7b7ead785997e33cc64ffc3ec1239ce"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/07_任务/DEMO-WEEK-01.md",
+      "sha256": "7921a1104d10f92a8b4e89d4e43153a85dcfc297eb6ab4c51cb5181314a220ec"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/11_规范/DEMO-规范.md",
+      "sha256": "d8dcc58a442c51805332d05177903e4333939553bb92951ed333619dca8dbabe"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/README.md",
+      "sha256": "7dc09b159500fe10f2ab72db4dfab05017105af440eeb7075f20a16b177b0e4e"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/candidate.document.json",
+      "sha256": "e02e0437d24a6a210d83e86c252a694b122167923704b4eebeecb4c7117bc4ac"
+    },
+    {
+      "path": "公文结果知识库/80_合成演示/candidate.map.reference.json",
+      "sha256": "5a34a750dc5006255001074ac8a463bdd597163b04bcc0634d6a3c125fc15f2d"
+    },
+    {
+      "path": "公文结果知识库/90_系统/compatibility.json",
+      "sha256": "a90995b45582abb25ff20d84409783b347fd5448b1905c347b102059a22bfb56"
+    },
+    {
+      "path": "公文结果知识库/90_系统/integration/KB_PROTOCOL.md",
+      "sha256": "bc6fbbb8ed4a24e4f8cc6d1fa0b005bb0db2d953923c8a115f3efc8e6e81ae66"
+    },
+    {
+      "path": "公文结果知识库/90_系统/integration/template-contracts.json",
+      "sha256": "754b92dc77038bd5c71deda4b378a22254fa89c7e150a6dc83f93428a5fdb95f"
+    },
+    {
+      "path": "公文结果知识库/90_系统/integration/接入现有Skills.md",
+      "sha256": "e81f735f81685a3c5977d79dfe4c8f63006acfeb9eba117da387964facc6b926"
+    },
+    {
+      "path": "公文结果知识库/90_系统/integration/模板字段映射.md",
+      "sha256": "a50d9506a4c938c9072cf7784040612accbb5514cbf705d0e7edde56ef3deb19"
+    },
+    {
+      "path": "公文结果知识库/90_系统/requirements-dev.txt",
+      "sha256": "ebc319f05921f7d8d196fb93e7e47ffabc2cdda3dbd7e261d76a8fbc5ea099c8"
+    },
+    {
+      "path": "公文结果知识库/90_系统/requirements.txt",
+      "sha256": "0b0709dc3105d98b29f4fc6a870c15c0cf42191498384ef8a2a32d3fcf5f34ed"
+    },
+    {
+      "path": "公文结果知识库/90_系统/schemas/outcome-context.schema.json",
+      "sha256": "330bf6d0a4f5889067964895ce75c71701309f7bd2b4665c8e1b4f06279632f7"
+    },
+    {
+      "path": "公文结果知识库/90_系统/schemas/outcome-order.schema.json",
+      "sha256": "09a1dd23fea2ea4f615c8d9e08bb1aaa2c004fe6bfbb3f31d3ef07e673545e01"
+    },
+    {
+      "path": "公文结果知识库/90_系统/tests/evidence/README.md",
+      "sha256": "e7fdccf5b31c4ac9cbfe7a15f3e2c2b54a8272d9332cf1fd3f0bf2024834a224"
+    },
+    {
+      "path": "公文结果知识库/90_系统/tests/test_bridge.py",
+      "sha256": "daa715a8add53b338138582c642061eb195383d9d9cd0855b4ebeca8325a84a8"
+    },
+    {
+      "path": "公文结果知识库/90_系统/tools/run_compatibility.py",
+      "sha256": "d53c97ec01e3f757253241f10cacd6514b9d31c3b531f1238904d63eaf7625d3"
+    },
+    {
+      "path": "公文结果知识库/90_系统/tools/vault_bridge.py",
+      "sha256": "de750e822cf14de9a41411de95784172e6ed2a9a876cf5a693a45f2b3ecb94ac"
+    },
+    {
+      "path": "公文结果知识库/90_系统/上游契约-LICENSE.txt",
+      "sha256": "e6f2f978718a462194c849a44867f318a0b2609c037a9f982ec95129dcf0e4d6"
+    },
+    {
+      "path": "公文结果知识库/90_系统/历史测试报告-v0.1.0.md",
+      "sha256": "f1ddef760dfb898170fd2c1a9bcf57f7966335dc25c32db68565f000d9249b9d"
+    },
+    {
+      "path": "公文结果知识库/90_系统/来源与设计依据.md",
+      "sha256": "420dfb24877d5ec7c07f24602e6b920d59048c27a1678e1795bc2f931fd399f1"
+    },
+    {
+      "path": "公文结果知识库/90_系统/测试与兼容性报告.md",
+      "sha256": "5c5bf9eaa0eb7b0702273ab3d0f11ca81f96d58140d4b4339729a955d2c8c5f5"
+    },
+    {
+      "path": "公文结果知识库/99_模板/01_单位工作档案.md",
+      "sha256": "200aa4d76bb43ea78c41c52b62ed35367771e38c1efcf177c1bf75a8e7f09919"
+    },
+    {
+      "path": "公文结果知识库/99_模板/02_来源登记.md",
+      "sha256": "b13dc9bc19bbd666e5c676d4dbb34e5a21d03159de66d148be6c8c08f9ae7ce0"
+    },
+    {
+      "path": "公文结果知识库/99_模板/03_本期事实.md",
+      "sha256": "121d1a8a63f34ce0c9bc87531fe1e8ad95e4a3fe095194156578d7600f4e4ecc"
+    },
+    {
+      "path": "公文结果知识库/99_模板/04_有效口径.md",
+      "sha256": "f48472fe233de732a50116ef3507e5be9e0dd6e8bfcf6f0b75b5953ce63687d5"
+    },
+    {
+      "path": "公文结果知识库/99_模板/05_表达偏好.md",
+      "sha256": "ef616ee8f30f470cfe41cc3560518175379299c85df8d12819d5f833f11417c6"
+    },
+    {
+      "path": "公文结果知识库/99_模板/06_交付规范.md",
+      "sha256": "11d224144da4ab01b75b5d43c30b4594627b169704f94404f6bf613c20c4358d"
+    },
+    {
+      "path": "公文结果知识库/99_模板/07_历史范文.md",
+      "sha256": "254d333e3c12af62008e6ce3e7bec9474ff8d82c6cd7b7116a6be9da7926ebca"
+    },
+    {
+      "path": "公文结果知识库/99_模板/08_任务订单.md",
+      "sha256": "3f0a65fe4ccf4303331f104c9bff1fefdc7309474fc7d09e5def8b9000b637d6"
+    },
+    {
+      "path": "公文结果知识库/99_模板/09_待确认问题.md",
+      "sha256": "47b8dfb475e9b403aea0fd646c9941478a8933efed5c88e94040e6da3867ee0f"
+    },
+    {
+      "path": "公文结果知识库/99_模板/10_改稿反馈.md",
+      "sha256": "d018f8fef98e7f8ba6fdd67f2132cb72d49bb3c2dae6f4074415c5338747afd4"
+    },
+    {
+      "path": "公文结果知识库/99_模板/11_客户验收.md",
+      "sha256": "a54b2032c9e447567b08a9d87db860503ace8a9e6714ee58a40ff24522d1d6d0"
+    },
+    {
+      "path": "公文结果知识库/99_模板/12_效果实验.md",
+      "sha256": "37460df2549f7f9b52fff68af6295a28fc357463ed63577b1fa02467c467d456"
+    },
+    {
+      "path": "公文结果知识库/99_模板/13_定稿归档.md",
+      "sha256": "c70e0e69524454cc2d822eac2b32ccd613c25d7f508f6b88eac223370e032d5e"
+    },
+    {
+      "path": "公文结果知识库/99_模板/14_规则变更记录.md",
+      "sha256": "0c45bec4eb8b2626f5b10780608550ba3a42ad2b4fe467876521081c0f6702de"
+    },
+    {
+      "path": "公文结果知识库/AGENTS.md",
+      "sha256": "5d82736b07e3d6e273a1b8f8d7d6a64cb735489bcc5bf7fabe050a2e68cb993b"
+    },
+    {
+      "path": "公文结果知识库/CHANGELOG.md",
+      "sha256": "1dcf96c48e43c1a602dcc7999f62bc604279ee996cfc4244bbd8584970c6b203"
+    },
+    {
+      "path": "公文结果知识库/LICENSE",
+      "sha256": "36ee4a0806f61f1ce80f5fb226de16f417bb7ef27dfe24828b2a09accfa83387"
+    },
+    {
+      "path": "公文结果知识库/README.md",
+      "sha256": "2e0779533125531bbb8d211aea31050e844e58d6d364f4913b233c040c7365f1"
+    },
+    {
+      "path": "公文结果知识库/SOURCE_SHA256SUMS",
+      "sha256": "c6a8fc2f5d0da5421e33d185a076d5aaa4c37080d47bf57503c0dd6fb92ad86d"
+    },
+    {
+      "path": "验收工具/run_all.py",
+      "sha256": "b8e91792a34c83db7d58add39d108c33f2c4f50c76d8a1fb76fa1dc9c0c527ed"
+    },
+    {
+      "path": "验收工具/run_demo.py",
+      "sha256": "d7ff79ef9674a16e391d0d90fbec2e61a9cdea5b5151d66a579c262cf509dfed"
+    },
+    {
+      "path": "验收工具/tests/test_pairing.py",
+      "sha256": "9320df59da32f5ddb9ac6c91bd5b33abc9249a5123896998732a403954dc9007"
+    }
+  ]
+}

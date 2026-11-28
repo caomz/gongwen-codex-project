@@ -1,0 +1,7 @@
+.obsidian/workspace*
+.obsidian/cache/
+**/__pycache__/
+**/.pytest_cache/
+70_导出/*
+!70_导出/README.md
+# 不要将含真实资料的整个 Vault 提交到公共 Git。此文件不是权限控制。

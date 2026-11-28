@@ -1,0 +1,44 @@
+{
+  "schema": "font-profiles/1",
+  "roles": {
+    "title": [
+      "方正小标宋_GBK",
+      "方正小标宋GBK",
+      "FZXiaoBiaoSong-B05",
+      "FZXiaoBiaoSong-B05S"
+    ],
+    "body": [
+      "仿宋",
+      "FangSong",
+      "仿宋_GB2312",
+      "FangSong_GB2312"
+    ],
+    "heading1": [
+      "黑体",
+      "SimHei"
+    ],
+    "heading2": [
+      "楷体",
+      "KaiTi",
+      "楷体_GB2312",
+      "KaiTi_GB2312"
+    ],
+    "page": [
+      "宋体",
+      "SimSun"
+    ],
+    "preview": [
+      "Noto Serif CJK SC",
+      "Noto Sans CJK SC",
+      "宋体",
+      "SimSun",
+      "仿宋",
+      "FangSong"
+    ]
+  },
+  "default_sample": "公文材料核对：标题正文，日期2026年11月26日；任务10项。",
+  "license_confirmed_by_default": false,
+  "files_included": false,
+  "automatic_installation": false,
+  "note": "候选名称用于识别，不把不同字库版本视为同一文件；具体采用须核对内部family、文件指纹、应用渲染与适用授权。"
+}

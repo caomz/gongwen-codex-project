@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "doc_type": "请示",
+  "mode": "draft",
+  "layout_profile": "general",
+  "header_mode": "electronic",
+  "writing_direction": "upward",
+  "issuer": "示例资料管理组",
+  "issuer_mark": "示例资料管理组文件",
+  "doc_number": "示资〔2026〕2号",
+  "signatory": "示例甲",
+  "title": "关于使用示例核对表的请示",
+  "recipients": [
+    "示例协调组"
+  ],
+  "issuer_signature": "示例资料管理组",
+  "signed_date": "2026-11-20",
+  "signature_mode": "unsealed",
+  "body_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "本请示为虚构测试稿，仅用于检验个人签发人与发文机关署名分开编排，不作为真实请示或审批依据。"
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "一、请示事项"
+    },
+    {
+      "kind": "paragraph",
+      "text": "拟在本次示例测试中使用统一核对表，用于记录资料名称、核对说明与待确认事项。申请范围仅限上述测试用途。"
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "二、有关说明"
+    },
+    {
+      "kind": "paragraph",
+      "text": "本例没有提供预算、采购或人员安排，不补写相关事实。请示事项的审查与批准由有权限的人员作出。"
+    },
+    {
+      "kind": "paragraph",
+      "text": "妥否，请批示。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "DEMO",
+      "title": "虚构测试输入",
+      "location": "examples/upward_request.json；仅用于软件测试"
+    }
+  ]
+}

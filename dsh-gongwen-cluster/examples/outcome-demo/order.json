@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "case_id": "DEMO-WEEK-01",
+  "product": "periodic-review-package",
+  "material_type": "brief",
+  "period_start": "2026-11-16",
+  "period_end": "2026-11-22",
+  "audience": "合成演示审阅人",
+  "purpose": "验证资料归集到送审候选稿的交付链路，不是商业效果案例",
+  "max_chars": 1500,
+  "max_revisions": 1,
+  "required_sections": [
+    {
+      "id": "progress",
+      "title": "一、本期进展"
+    },
+    {
+      "id": "issues",
+      "title": "二、存在问题"
+    },
+    {
+      "id": "next",
+      "title": "三、下一步安排"
+    }
+  ],
+  "template_id": "material-basic-v1",
+  "target_editor": "Word/WPS（需在实际使用版本验收）",
+  "scope_confirmed": true,
+  "data_policy": {
+    "classification": "public",
+    "authority_reference": "本包自编合成演示资料",
+    "model_route": "local_model",
+    "environment_confirmed": true
+  }
+}

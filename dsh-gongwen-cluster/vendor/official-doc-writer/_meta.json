@@ -1,0 +1,21 @@
+{
+  "name": "official-doc-writer",
+  "version": "2.0.1+outcome.1",
+  "category": "core",
+  "description": "中文公文写作辅助与统一DOCX生成，结构检查与人工验收分离；基于用户附件v1.0.0优化。",
+  "triggers": [
+    "公文生成",
+    "党政机关公文",
+    "通知",
+    "报告",
+    "请示",
+    "official document",
+    "government doc",
+    "GB/T 9704"
+  ],
+  "runtime": {
+    "python": ">=3.10"
+  },
+  "font_files_bundled": false,
+  "full_compliance_certified": false
+}

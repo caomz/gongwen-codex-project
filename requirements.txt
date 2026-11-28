@@ -1,0 +1,6 @@
+# Runtime pins inherited from the reviewed paired release.
+python-docx==1.2.0
+lxml==6.1.1
+fonttools==4.63.0
+jsonschema==4.26.0
+PyYAML==6.0.3

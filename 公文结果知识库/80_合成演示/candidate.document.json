@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "doc_type": "报告",
+  "mode": "draft",
+  "layout_profile": "material",
+  "header_mode": "none",
+  "writing_direction": "parallel",
+  "title": "示例资料核对工作简报",
+  "body_blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "一、本期进展"
+    },
+    {
+      "kind": "paragraph",
+      "text": "本期共登记10项资料核对任务，其中3项已完成核对，其余7项正在推进。"
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "二、存在问题"
+    },
+    {
+      "kind": "paragraph",
+      "text": "两份资料的字段名称仍需核实，尚未形成最终结论。"
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "三、下一步安排"
+    },
+    {
+      "kind": "paragraph",
+      "text": "下一步继续核对未完成事项，保留原始记录，不补写没有依据的成效。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "合成演示资料",
+      "location": "sources/weekly.txt"
+    }
+  ],
+  "fonts": {
+    "title": "Noto Sans CJK SC",
+    "body": "Noto Sans CJK SC",
+    "heading1": "Noto Sans CJK SC",
+    "heading2": "Noto Sans CJK SC",
+    "page": "Noto Sans CJK SC"
+  }
+}

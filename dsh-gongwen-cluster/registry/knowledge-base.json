@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "companion_version": "0.1.1",
+  "cluster_version": "0.2.0-alpha.2",
+  "handoff_schema": "1.1",
+  "bridge_path": "90_系统/tools/vault_bridge.py",
+  "bridge_sha256": "de750e822cf14de9a41411de95784172e6ed2a9a876cf5a693a45f2b3ecb94ac",
+  "schemas": {
+    "outcome-order.schema.json": "09a1dd23fea2ea4f615c8d9e08bb1aaa2c004fe6bfbb3f31d3ef07e673545e01",
+    "outcome-context.schema.json": "330bf6d0a4f5889067964895ce75c71701309f7bd2b4665c8e1b4f06279632f7"
+  },
+  "automatic_discovery": false,
+  "gui_tested": false
+}

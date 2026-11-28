@@ -1,0 +1,13 @@
+{
+  "companion_version": "0.1.1",
+  "cluster_version": "0.2.0-alpha.2",
+  "schemas": {
+    "outcome-order.schema.json": "09a1dd23fea2ea4f615c8d9e08bb1aaa2c004fe6bfbb3f31d3ef07e673545e01",
+    "outcome-context.schema.json": "330bf6d0a4f5889067964895ce75c71701309f7bd2b4665c8e1b4f06279632f7"
+  },
+  "dsh_registered": false,
+  "obsidian_gui_tested": false,
+  "base_source_archive": "dsh-gongwen-cluster-0.2.0-alpha.1.zip",
+  "base_source_archive_sha256": "9056c2af4e3f8bfe3d0b29733e286189bcc8ed1f0fd91568b51118ff2b7179c6",
+  "handoff_schema": "1.1"
+}

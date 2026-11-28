@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "task_id": "demo-revise",
+  "task": "revise",
+  "deliverable": "docx",
+  "classification": "internal"
+}

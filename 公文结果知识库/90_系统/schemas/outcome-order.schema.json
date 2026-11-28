@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gongwen:outcome-order:1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "product": {
+      "const": "periodic-review-package"
+    },
+    "material_type": {
+      "enum": [
+        "brief",
+        "period_summary"
+      ]
+    },
+    "period_start": {
+      "type": "string",
+      "format": "date"
+    },
+    "period_end": {
+      "type": "string",
+      "format": "date"
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "max_chars": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 3000
+    },
+    "max_revisions": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "required_sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          }
+        },
+        "required": [
+          "id",
+          "title"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "template_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "target_editor": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "scope_confirmed": {
+      "type": "boolean"
+    },
+    "data_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "classification": {
+          "enum": [
+            "public",
+            "authorized_non_sensitive"
+          ]
+        },
+        "authority_reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "model_route": {
+          "enum": [
+            "local_model",
+            "approved_external_model",
+            "unknown"
+          ]
+        },
+        "environment_confirmed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "classification",
+        "authority_reference",
+        "model_route",
+        "environment_confirmed"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_id",
+    "product",
+    "material_type",
+    "period_start",
+    "period_end",
+    "audience",
+    "purpose",
+    "max_chars",
+    "max_revisions",
+    "required_sections",
+    "template_id",
+    "target_editor",
+    "scope_confirmed",
+    "data_policy"
+  ]
+}

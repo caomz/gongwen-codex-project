@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "observations": [
+    {
+      "task_key": "SYNTHETIC-1",
+      "arm": "A",
+      "operator_id": "SYNTHETIC-USER",
+      "task_fingerprint": "21b9edf312df6045d50195629cc4a7252d2cdcb62d0adc5ed25333494e6248bc",
+      "model_id": "none",
+      "minutes": {
+        "prepare": 15,
+        "draft": 50,
+        "verify": 15,
+        "revise": 10,
+        "layout": 10,
+        "rework": 10
+      },
+      "setup_minutes": 0,
+      "setup_allocation_count": 3,
+      "supplier_minutes": 0,
+      "supplier_hourly_cost": 120,
+      "variable_cost": 0,
+      "revenue": 0,
+      "quality_score": 4,
+      "critical_errors": 0,
+      "revision_rounds": 1,
+      "accepted": true,
+      "repeat_payment_observed": false
+    },
+    {
+      "task_key": "SYNTHETIC-1",
+      "arm": "B",
+      "operator_id": "SYNTHETIC-USER",
+      "task_fingerprint": "21b9edf312df6045d50195629cc4a7252d2cdcb62d0adc5ed25333494e6248bc",
+      "model_id": "synthetic-model",
+      "minutes": {
+        "prepare": 15,
+        "draft": 10,
+        "verify": 25,
+        "revise": 20,
+        "layout": 10,
+        "rework": 10
+      },
+      "setup_minutes": 15,
+      "setup_allocation_count": 3,
+      "supplier_minutes": 0,
+      "supplier_hourly_cost": 120,
+      "variable_cost": 0,
+      "revenue": 0,
+      "quality_score": 4,
+      "critical_errors": 0,
+      "revision_rounds": 1,
+      "accepted": true,
+      "repeat_payment_observed": false
+    },
+    {
+      "task_key": "SYNTHETIC-1",
+      "arm": "C",
+      "operator_id": "SYNTHETIC-USER",
+      "task_fingerprint": "21b9edf312df6045d50195629cc4a7252d2cdcb62d0adc5ed25333494e6248bc",
+      "model_id": "synthetic-model",
+      "minutes": {
+        "prepare": 12,
+        "draft": 8,
+        "verify": 14,
+        "revise": 8,
+        "layout": 5,
+        "rework": 5
+      },
+      "setup_minutes": 30,
+      "setup_allocation_count": 3,
+      "supplier_minutes": 10,
+      "supplier_hourly_cost": 120,
+      "variable_cost": 3,
+      "revenue": 50,
+      "quality_score": 4,
+      "critical_errors": 0,
+      "revision_rounds": 1,
+      "accepted": true,
+      "repeat_payment_observed": false
+    }
+  ]
+}

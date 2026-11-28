@@ -1,0 +1,127 @@
+{
+  "schema": "attachment-provenance/1",
+  "archive_sha256": "c4b77424498f6bf182c0eaa4c1744dbc423f45d6eccc128e0ca01f1c546defa2",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "e6f2f978718a462194c849a44867f318a0b2609c037a9f982ec95129dcf0e4d6",
+      "bytes": 1086,
+      "included_as_binary": false
+    },
+    {
+      "path": "README.md",
+      "sha256": "a2f5129c1bc8e4ab3324ba9a17bc56ab0449abcb4a3feb12cf13a564a7f3d548",
+      "bytes": 5778,
+      "included_as_binary": false
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "e47393ee550efb3afa888196be92ebd3711bec108214bc84495dae850949803a",
+      "bytes": 4245,
+      "included_as_binary": false
+    },
+    {
+      "path": "_meta.json",
+      "sha256": "516dd009d2f5a876dcdfc5bf52f59578f01c245fb8e20db815d828a39cbca1f5",
+      "bytes": 508,
+      "included_as_binary": false
+    },
+    {
+      "path": "document_generator.py",
+      "sha256": "a141093b5d4bbb406ee53453ee48a07b3f35945c05a113f7a7fb9ab740fbab2a",
+      "bytes": 20290,
+      "included_as_binary": false
+    },
+    {
+      "path": "evals/default-evals.json",
+      "sha256": "a8b411b1cfe292c2a90ae268ccb4e712779601a86e10e990e242c1bd8119b62a",
+      "bytes": 964,
+      "included_as_binary": false
+    },
+    {
+      "path": "examples.md",
+      "sha256": "71aceab06b264179d9d280dee70b5ee9101cc8c1012e7251c424e293c01bc81c",
+      "bytes": 6559,
+      "included_as_binary": false
+    },
+    {
+      "path": "fonts/FONTS_LIST.md",
+      "sha256": "8ea9f5d39ab7539eeb985630e6895ece31b65c25c394c9b1d3b870d26b13f790",
+      "bytes": 1398,
+      "included_as_binary": false
+    },
+    {
+      "path": "fonts/README.md",
+      "sha256": "86a53db50cdaac8795d2918f542741701f910d05a7b74a4fc93c66e717b6ad51",
+      "bytes": 3914,
+      "included_as_binary": false
+    },
+    {
+      "path": "fonts/SIMFANG.TTF",
+      "sha256": "3e2d44b01c9a248a61bedae4f15c8aae501328b1f7adfe6e111a5da5aa5c5104",
+      "bytes": 10578152,
+      "included_as_binary": false
+    },
+    {
+      "path": "fonts/SIMHEI.TTF",
+      "sha256": "aa4560dd8fe5645745fed3ffa301c3ca4d6c03cbd738145b613303961ba733b8",
+      "bytes": 9753388,
+      "included_as_binary": false
+    },
+    {
+      "path": "fonts/SIMKAI.TTF",
+      "sha256": "9dd76f7ab430edd091db24c3f18e71410325c1414141aad5fe67947873ffba06",
+      "bytes": 11787328,
+      "included_as_binary": false
+    },
+    {
+      "path": "fonts/SIMSUN.TTC",
+      "sha256": "05068fa1acae212120dcc7e98c884b174a6eca252a636b4b64030235473ec27e",
+      "bytes": 18008680,
+      "included_as_binary": false
+    },
+    {
+      "path": "fonts/方正小标宋GBK.TTF",
+      "sha256": "071768c8b8e2ade4e739814bc863418c090bfe3a6f61c85992d4234ecb468ec8",
+      "bytes": 13099364,
+      "included_as_binary": false
+    },
+    {
+      "path": "references/GBT_9704-2012_党政机关公文格式.md",
+      "sha256": "69793fc18fac1cb4faac5ac595e35e0ce4d5a28d90381b48aa100085f0698261",
+      "bytes": 18643,
+      "included_as_binary": false
+    },
+    {
+      "path": "scripts/__pycache__/generate_official_doc.cpython-313.pyc",
+      "sha256": "801c7d5c73d86b9b057c1d07469f208facfa93385510286ae5d9ba1d5aa57c45",
+      "bytes": 14299,
+      "included_as_binary": false
+    },
+    {
+      "path": "scripts/dialog_manager.py",
+      "sha256": "24fd26cd0c25e7632885c179c152c39b2c22a8676d9a8e7db61fc9da0d4506c6",
+      "bytes": 21150,
+      "included_as_binary": false
+    },
+    {
+      "path": "scripts/generate_official_doc.py",
+      "sha256": "910d5cbb254b3a4d88ea855ef6d44e4407f712604c1e5b39114da0c28b2539c5",
+      "bytes": 9696,
+      "included_as_binary": false
+    },
+    {
+      "path": "scripts/install_fonts.py",
+      "sha256": "6f596a578241ca4183c9f178003c8b9eeac675f5c81b8cc3a242d4f21abf5038",
+      "bytes": 14601,
+      "included_as_binary": false
+    },
+    {
+      "path": "scripts/smart_prompts.py",
+      "sha256": "8ab455c34094cef2e9023dee57e58cc13794d41d14b92adc30eba4cf0a7f8351",
+      "bytes": 12740,
+      "included_as_binary": false
+    }
+  ],
+  "code_executed": false
+}

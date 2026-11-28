@@ -1,0 +1,58 @@
+{
+  "schema": "project-resources/1",
+  "version": "0.4.0-resources.1",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0e6394ca4bfcdb4ec271f22fa7f13ed89212d3dbd858be3d1abfe786ff3272fb"
+    },
+    {
+      "path": "SOURCE_REVIEW.md",
+      "sha256": "a4ca2902be71b5c9cbb208023bea15fd15a4bffee22cd0567d61edff8f175130"
+    },
+    {
+      "path": "dependencies/README.md",
+      "sha256": "cdf03d11aa745e6198d86ee5dc8e5706cbdcbdb710ddcc0c71becb987f61e214"
+    },
+    {
+      "path": "dependencies/pins.json",
+      "sha256": "dc5c8ac91ed559acd817ac606c0cfcbe7aac29377857d6b9e4bd1778fa425774"
+    },
+    {
+      "path": "dependencies/requirements-tested.txt",
+      "sha256": "63d046298fdeb113a6e5f97d805df3f09041b7be37576b48cf536d81cb35b16c"
+    },
+    {
+      "path": "fonts/README.md",
+      "sha256": "bc346a7f350718faff022075f1253745206f4147d478eb52d6659016f6f278d2"
+    },
+    {
+      "path": "fonts/attachment-inventory.json",
+      "sha256": "7770f82db8ce7eac18761fb7cd7a3a72c7a7cba337a76381f5a50d5fc0eb8801"
+    },
+    {
+      "path": "fonts/profiles.json",
+      "sha256": "ad6d2edcda7945ac41ec190199b1711e25f62d2e2269e55540623cae0262996d"
+    },
+    {
+      "path": "layout/general-reference.json",
+      "sha256": "abbdac95fc84b06143a0bd25719785d549e51480a0ee29a9d46291463fdf9ab3"
+    },
+    {
+      "path": "licenses/official-doc-writer-MIT.txt",
+      "sha256": "729d3da0a45af9186b4cd6857c5680e013189b58015c892d153c541250cc4b75"
+    },
+    {
+      "path": "source-inventory.json",
+      "sha256": "06325279208f61e00bed19cfd2a446f92a55f9abac118ed105dcb32634b6d7ec"
+    },
+    {
+      "path": "writing/elements.json",
+      "sha256": "f7900d2e8404689bdf3baec445de58023136ed9cf82c70843ac05fde197c422d"
+    },
+    {
+      "path": "writing/genre-hints.json",
+      "sha256": "8c32417648c80d5a8e961657d9c4034622cc8a4d79d89d7dae0e7c7a5548f6a2"
+    }
+  ]
+}
