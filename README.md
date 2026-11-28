@@ -91,3 +91,7 @@ python project.py verify-release
 哈希、一致性检查和测试通过不证明事实真实、许可真实、语义正确或审批完成。结果始终是“候选稿待人工检查”，Word/WPS逐页核对、正常审阅签发仍由真实人员完成。实际Codex起草、各平台运行、办公软件和真实基层新手体验须独立验收。
 
 不读扫描件、PDF、Excel、复杂Word；不办理正式红头、联合行文、行政决定，不提供任意Word原生修订。选集接口不是文件系统权限隔离。本项目没有自动上架、联网安装或上传业务资料。
+
+## License
+
+See [MIT License](LICENSE) for the new project wrapper. Preserved components retain their own LICENSE and THIRD_PARTY_NOTICES. No fonts are redistributed.
